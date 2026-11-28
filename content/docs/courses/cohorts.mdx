@@ -75,6 +75,37 @@ Click **Create Cohort**. The dialog opens with two ways to start:
 | **Certificate available from** | A date before which a passing learner still cannot download their certificate. Leave it empty and the batch's end date is used. |
 | **Allow Late Enrollment** | On lets people join after the batch has started. Off closes it the moment teaching begins. See [Enrolment windows](/docs/knowledgebase/enrollment-access/enrollment-windows). |
 
+### What this batch publishes
+
+Two of the course's own settings can be answered again, for this batch alone.
+
+| Field | What it does |
+|---|---|
+| **Transcript for this batch** | Whether learners of **this** batch can see and download their result. |
+| **Certificate for this batch** | Whether learners of **this** batch receive the certificate the course awards. |
+
+Each is a switch, and under it a line saying where that answer comes from:
+
+- **Following the programme** — the batch has not been set, so it does whatever the
+  course does, now and whenever you change it. The switch shows what the course
+  currently publishes. This is how every batch starts, and how every batch made before
+  this existed still behaves.
+- **Set for this batch** — you have answered for this batch, and it keeps that answer
+  even if the course changes. **Follow the programme** beside it hands the batch back.
+
+Flipping a switch sets the batch. Every other batch of the course carries on untouched.
+
+The course's own switch stays the master one. A batch can take a document away; it can
+never hand out one the course is withholding — if **Enable Certificate** is off for the
+course, no batch of it awards a certificate, whatever the batch says.
+
+<Callout type="info">
+Switching a batch off stops **new** certificates. One already issued stays in that
+learner's hands and stays verifiable — the same as switching the course off. To take an
+issued certificate back, revoke it: see
+[Issuing certificates](/docs/knowledgebase/certificates/issuing-certificates).
+</Callout>
+
 ### How the batch is divided
 
 **Breakpoint Interval** cuts the batch into terms between its start and end dates:
@@ -148,8 +179,17 @@ one. See [Pricing](/docs/knowledgebase/selling-payments/pricing).
 </Accordion>
 
 <Accordion title="What does Re-use from Existing copy?">
-The batch's settings always. Its content only if you answer **Yes, include all content**.
-It does not copy learners, marks or prices.
+The batch's settings always — including **Transcript for this batch** and **Certificate
+for this batch**, so a copy of a withheld batch is withheld too. Its content only if you
+answer **Yes, include all content**. It does not copy learners, marks or prices. Dates
+are not copied: a new batch starts with none.
+</Accordion>
+
+<Accordion title="I switched the transcript off for one batch and it went off for all of them.">
+That was true until recently and is now fixed. Make sure you are using **Transcript for
+this batch**, inside the batch, and not **Enable Transcript** on the course — the course
+setting still covers every batch, which is what it is for. A batch whose line reads
+**Following the programme** has not been set at all, so it will keep tracking the course.
 </Accordion>
 
 </Accordions>

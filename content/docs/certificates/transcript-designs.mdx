@@ -43,6 +43,28 @@ never reports one thing at the top and another at the bottom.
 Column headings are the design's own text. Change them in the builder — they are not
 fixed labels.
 
+### When the programme is failed
+
+**Hide the overall result when the programme is failed** decides what the summary rows
+and the result cards show for a learner whose programme judged them failed.
+
+| Choice | The Percentage and Remarks columns show |
+|---|---|
+| **Off** (the default) | The figures, as always. **Final Result** still reads *Fail*. |
+| **On** | A dash in place of each figure, and the scheme's own word for a failure — راسب, *Fail*, whatever your bands call it — in place of the grade. |
+
+Turn it on where an average beside a failing verdict reads as a contradiction: 66.86%
+next to *Fail* answers "what did this average to", which is not the question the
+document is being read for once the verdict is in. The marks columns are untouched
+either way — what a learner scored is true whatever the verdict is, and those are the
+figures they can check by hand.
+
+A **term** steps back on the same rule, asked of the subjects inside it, which is what
+points a reader at the term the failure is in.
+
+The one-line result summary on the learner's own programme page follows this setting
+too, so the page and the document never show different figures.
+
 ## Choosing which design a programme uses
 
 | Setting | Where | Effect |
@@ -84,8 +106,15 @@ Designs are chosen on the programme. A batch follows its course.
 </Accordion>
 
 <Accordion title="Learners cannot see their transcript at all.">
-That is a different setting — **Enable Transcript** on the course. See
+That is a different setting — **Enable Transcript** on the course, or **Transcript for
+this batch** on their batch. See
 [Transcripts and results](/docs/knowledgebase/progress-grading/transcripts).
+</Accordion>
+
+<Accordion title="A learner's percentage shows as a dash.">
+**Hide the overall result when the programme is failed** is on for that design, and the
+programme's passing basis failed that learner. The word beside the dash is the scheme's
+own word for a failure. Their subject marks are still printed in full.
 </Accordion>
 
 <Accordion title="Can one design serve both certificates and transcripts?">
