@@ -47,13 +47,28 @@ A **Live** lesson is a class with a time attached. It asks for:
 | **Live Session Provider** | **Zoom**, **Google Meet**, **Microsoft Teams**, **Self Hosted**, **Direct URL** or **Other**. Required. |
 | **Meeting Starts At** | The date and time. Required. |
 | **Duration** | How long it runs. Required. |
-| **Meeting Link (Join Link)** | Where learners join. |
+| **Meeting Link (Join Link)** | Where learners join. Filled in for you when Edushade creates the meeting. |
 | **Meeting Password** | Optional, for meetings that need one. |
 
-<Callout type="info">
-Zoom and Google Meet can create the meeting for you once they are connected, instead of
-you pasting a link. See [Integrations](/docs/knowledgebase/settings/integrations).
-</Callout>
+### Let Edushade create the meeting
+
+With **Zoom** or **Google Meet** as the provider, turn on **Create the Zoom meeting for me**
+(or **Create the Google Meet meeting for me**). When you save, the meeting is created on
+the connected account and its join link appears in **Meeting Link**, ready for learners.
+
+- The meeting goes on the first instructor's own Zoom or Google account if they have
+  connected one, and otherwise on the academy's.
+- Change the lesson's time, length or title and the meeting moves with it, keeping its
+  link. Delete the lesson and the meeting is removed.
+- Turning the switch off leaves the meeting and its link as they are; from then on you
+  manage them yourself.
+- On Zoom, a lesson password of up to 10 characters becomes the meeting's passcode.
+  Otherwise Zoom sets one, and learners see that one.
+
+If neither the instructor nor the academy has connected the provider, the save stops and
+tells you so. Connect it under **Settings › Integrations › Conferencing** (see
+[Integrations](/docs/knowledgebase/settings/integrations)), or turn the switch off and
+paste a link yourself. The same switch is on the live class form in the mobile app.
 
 A live lesson is a lesson, not a booking. If you want learners to pick a slot from your
 availability, that is [Live sessions and bookings](/docs/knowledgebase/bookings)
