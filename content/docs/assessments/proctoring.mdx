@@ -1,112 +1,175 @@
 ---
 title: "Keeping an Exam Honest"
-description: "What Edushade actually gives you for exam integrity — and the one thing it does not."
+description: "Supervising a quiz while it is taken, flagging attempts worth a second look, reviewing them, and the settings that make an exam hard to game."
 ---
 
-Let us be clear about the limits first, because it saves you planning around something
-that is not there.
+Edushade can supervise a quiz while a learner takes it: it holds them to the rules you
+switch on, keeps a record of every time they break one, and flags the attempts worth a
+second look. You then review those attempts and decide whether each was fair.
+
+It is worth knowing the limits first:
 
 <Callout type="warn">
-**There is no webcam proctoring.** Edushade does not watch a learner through their
-camera, lock their browser, record their screen, or detect another person in the room.
-Nothing in the platform supervises a learner taking an exam at home.
+**Supervision records; it does not watch.** Nobody sees a live video, the browser is not
+locked down, and nothing detects another person in the room. The camera takes still
+photos at intervals; the screen is shared or captured at intervals. A determined learner
+with a second device can still get help. For a high-stakes exam, invigilation in a room
+is still the strongest option.
 </Callout>
-
-What it does give you is a set of settings that, used together, make an unsupervised
-assessment considerably harder to game — and make an invigilated one practical to run.
 
 <WhoCan roles="Admin, Instructor" />
 
-## What you can actually do
+## Supervising a quiz
 
-### Make two learners' papers different
+Open the quiz's **Settings** step. The **Supervision** card holds every rule, and each
+one is off until you switch it on. A quiz with nothing switched on is not supervised at
+all.
+
+| Rule | What the learner is held to |
+|---|---|
+| **Full screen** | The quiz opens full screen; leaving it is recorded. Browsers that cannot go full screen, such as Safari on iPhone, skip this rule, and the learner is told before starting. |
+| **Block copying** | Copying and pasting are blocked in the browser, and each try is recorded. The mobile app cannot block them or screenshots, and tells learners so. |
+| **Stay on the quiz** | Switching to another tab, window or app is recorded. |
+| **One tab or device at a time** | Opening the quiz in a second tab or device moves it there, and the first one stops. Each move is recorded. |
+| **Camera** | **Must stay on**, or **Take photos** at an interval you choose. |
+| **Screen sharing** | **Must be shared** (the learner shares their entire screen for the whole quiz), or **Take captures** of it at an interval. |
+
+Every time a learner breaks a rule it counts as a **break**. Set a **Limit** on breaks
+and choose what happens **At the limit**: **Warn and carry on**, or **Hand in the
+attempt**. A limit of 0 records breaks without one.
+
+### What learners are told before they start
+
+Before a supervised quiz starts, the learner sees every rule that applies to them, how
+long their record is kept, and anything their device cannot do. If the quiz takes camera
+photos or screen captures, they must agree to that notice to start.
+
+A quiz that needs the camera or screen sharing cannot start on a device that has
+neither. Screen sharing works only in Chrome, Edge or Firefox on a computer; a learner on
+a phone, a tablet or the mobile app is asked to open the quiz on a computer. A camera
+quiz is taken in a web browser, not the app.
+
+If the quiz is moved to another tab or device, the first one shows that the quiz is open
+elsewhere and offers **Continue here**. Continuing counts as a break, and the learner is
+told so — including when it would reach the limit.
+
+## Flagging attempts for review
+
+Under **Flag attempts for review when**, choose what makes a handed-in attempt worth a
+second look:
+
+| Check | Flags an attempt when |
+|---|---|
+| **Breaks reach** | It has at least this many breaks. New quizzes start at 3. |
+| **Time away from the quiz reaches** | The total time in another tab, window or app reaches this many minutes. Needs **Stay on the quiz**. |
+| **Time with the camera off reaches** | The camera was off or blocked for this long in total. Shown when the camera is used. |
+| **Opened in another tab or device** | The quiz was moved to a second tab or device. Needs **One tab or device at a time**. |
+| **Screen sharing stopped or never started** | The learner stopped sharing their screen, or never shared it. Shown when screen sharing is used. |
+| **Handed in at the limit** | The attempt was handed in automatically at the break limit. On for new quizzes. |
+
+0 or off skips a check. Every attempt is checked the moment it is handed in, however
+that happens — by the learner, at the time limit, or at the break limit. Learners are
+never told an attempt was flagged.
+
+## Reviewing a flagged attempt
+
+Flagged attempts wait in <Path>Teach > Attempts to review</Path>, across every quiz. On a quiz's
+**Participants** list, the **Integrity** column shows each attempt as **Clear**,
+**Flagged — needs review**, **Fair** or **Unfair**, with the reasons on hover. The counts
+above the list — total, clear, needing review, fair and unfair — filter it when you
+click one.
+
+Open an attempt to see why it was flagged, how long the learner was away or had the
+camera off, every photo and capture, and the full timeline of what was recorded. Then
+record a decision:
+
+1. Choose **Fair** or **Unfair**.
+2. Add a **Note** saying why. It is kept with the decision.
+3. For an unfair attempt, tick **Cancel the result** if the score should not count.
+4. Choose **Save decision**.
+
+Every decision is kept, with who made it and when, and the latest one stands. You can
+change your mind later: deciding again without **Cancel the result** gives the learner
+their score back.
+
+A cancelled result counts as zero in grades, progress, leaderboards and competitions.
+The learner's result page says the result was cancelled after a review of the exam's
+supervision record, and shows no marks.
+
+## Who can see the record
+
+The number of breaks on an attempt is visible to anyone who can see the quiz's
+participants. The record behind it — the timeline, photos and captures — and the review
+itself need the **View supervision records and review attempts** permission. Admins
+have it. Give it to any other role that should review attempts, such as instructors or
+coordinators, under <Path>People > Roles & Permissions</Path>.
+
+## How long records are kept
+
+**Keep supervision records for** sets how many days after an attempt is handed in its
+timeline, photos and captures are deleted. The number of breaks stays on the attempt,
+and the attempt says when its record was deleted. A flagged attempt keeps its record
+until someone decides on it, however long that takes.
+
+## Making the paper hard to game
+
+Supervision works best alongside the settings that make copying pointless:
 
 | Setting | Effect |
 |---|---|
 | **Shuffle questions** | Every learner gets a different order. |
 | **Shuffle answer options** | Options move within each question. |
-
-Side-by-side copying stops being useful, because "C" is not the same answer twice.
-
-### Limit the window
-
-| Setting | Effect |
-|---|---|
-| **Time limit** | A learner has that many minutes, not an afternoon. |
-| **Allow Pause** off | The clock does not stop. |
+| **Time limit**, with **Allow Pause** off | A learner has that many minutes, and the clock does not stop. |
 | **Availability window** | The quiz exists only between the dates you set. |
-
-A tight window is the single most effective setting. An exam open for 90 minutes on one
-evening is a very different thing from one open all week.
-
-### Limit the attempts
-
-**Maximum Attempts** of 1, with the programme's replacement policy set to **Replace**,
-means one sitting and one mark. See
-[Attempts and retakes](/docs/knowledgebase/assessments/attempts-and-retakes).
-
-### Hold the results
-
-Switch **Show each learner's score as soon as they submit** off and set **Release scores
-on** to a time after the window closes. Nobody leaving early can tell the queue what
-came up.
-
-### Control who starts
-
-**Password protected** gives you a password to hand out in the room — which is what
-makes it useful for an invigilated sitting, and nearly useless for a remote one.
-
-### Draw on a bigger pool
+| **Maximum Attempts** of 1 | One sitting, one mark. See [Attempts and retakes](/docs/knowledgebase/assessments/attempts-and-retakes). |
+| Scores held until after the window | Nobody leaving early can tell the queue what came up. |
+| **Password protected** | A password you hand out in the room, for an invigilated sitting. |
 
 Keeping many questions in the
 [Content Bank](/docs/knowledgebase/courses/content-bank) and building several versions
 of a paper is slower to set up and much harder to defeat than any single setting.
 
-## What you can see afterwards
-
-Honesty is also something you check after the fact:
-
-- **Participants** — who sat it and when.
-- **Non-participants** — who did not.
-- **Quiz analytics** — scores, time taken, and how each question performed. An answer
-  pattern that is identical across three learners, or a 40-minute paper finished in
-  four, shows up here.
-
-See [Quiz analytics](/docs/knowledgebase/assessments/quiz-analytics).
-
 ## A workable recipe for a real exam
 
 1. Shuffle questions and options.
-2. Time limit on, **Allow Pause** off.
-3. Maximum Attempts 1.
-4. A narrow availability window.
-5. Scores held, released after the window.
-6. **Show answer after activity** off.
-7. Check the analytics before you publish results.
-
-That is as far as the platform goes. Beyond it, you are into invigilation — in a room,
-or with a service outside Edushade.
+2. Time limit on, **Allow Pause** off, a narrow availability window.
+3. Maximum Attempts 1, scores held until the window closes.
+4. **Stay on the quiz** and **One tab or device at a time** on, with a break **Limit**.
+5. **Camera** set to **Take photos**, and screen sharing if learners sit it on computers.
+6. Flag on breaks and time away; review every flagged attempt before you release results.
+7. Check the [quiz analytics](/docs/knowledgebase/assessments/quiz-analytics) for
+   identical answer patterns or papers finished impossibly fast.
 
 ## Common questions
 
 <Accordions type="single">
 
-<Accordion title="Can I stop learners opening another tab?">
-No. Nothing in the platform watches or restricts what else is on their screen.
+<Accordion title="Can a learner get round supervision?">
+Some of it, with effort. The rules are kept by the learner's browser or app, so a
+learner with technical knowledge, or a second device beside them, can avoid some of what
+is recorded. That is why flagged attempts are reviewed by a person, and why invigilation
+in a room remains the strongest option for a high-stakes exam.
 </Accordion>
 
-<Accordion title="Can I require a camera during the exam?">
-No. There is no camera requirement and no identity check during an assessment.
+<Accordion title="Is there live video or a recording of the whole exam?">
+No. The camera takes still photos at the interval you set, and screen captures are taken
+the same way. Nobody watches live.
 </Accordion>
 
-<Accordion title="How do I know who actually sat it?">
-You know which account did. Identity beyond the account is not something the platform
-can establish, which is why high-stakes exams are usually invigilated in person.
+<Accordion title="Why was an attempt with no breaks flagged?">
+Open it to see the reasons. Time away, time with the camera off, a screen that was never
+shared, or a hand-in at the limit can each flag an attempt on their own.
 </Accordion>
 
-<Accordion title="Is there anything that flags suspicious attempts?">
-Not automatically. The analytics give you the evidence — time taken, scores, question
-performance — and you read it.
+<Accordion title="Are attempts from before flagging was switched on checked?">
+No. Only attempts handed in after a quiz's checks are set are flagged. Earlier attempts
+show no integrity status.
+</Accordion>
+
+<Accordion title="Can learners take a supervised quiz in the mobile app?">
+Yes, unless it uses the camera or screen sharing. In the app, leaving the app counts as
+leaving the quiz, and the app already fills the screen. It cannot block copying or
+screenshots, and tells the learner so before they start.
 </Accordion>
 
 </Accordions>
