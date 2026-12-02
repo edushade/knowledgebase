@@ -1,0 +1,89 @@
+---
+title: "Attendance Marks"
+description: "Turn a batch's register into marks that count in the grade, split them into periods, and set a minimum attendance to sit an exam."
+---
+
+An attendance marks item turns the register into marks, weighted in the grade like a
+quiz. You can give marks for the share of classes attended, a fixed number per class,
+or by bands, and split the term into periods that each carry their own marks.
+
+<WhoCan roles="Admin, Instructor" />
+
+## Adding attendance marks
+
+Attendance marks are part of the curriculum. In the course's or the batch's curriculum
+builder, add **Attendance marks** where it belongs, give it a **Title** and the marks
+it is **Worth**, then weight it on the grading weights page like any other assessment.
+The marks are worked out from each batch's own register.
+
+## How marks are given
+
+| Choice | What a learner earns |
+|---|---|
+| **Share of classes attended** | The item's marks times the share of counted classes they attended. 9 of 12 classes on a 20-mark item is 15. |
+| **Marks for each class** | A fixed number of marks per class attended, up to the item's total. |
+| **By attendance bands** | Marks by band: for example 90% or more earns all 20, 75% or more earns 15. Below every band, attendance earns nothing. |
+
+## What each mark is worth
+
+- **A late arrival counts as** a full class by default. You can make it three quarters,
+  half, a quarter or nothing.
+- **An excused absence is** left out of the count by default, so it counts neither for
+  nor against the learner. It can instead count as an absence or as part of a class.
+- **Watching the recording instead counts as** whatever you choose, from a full class
+  to nothing.
+- A learner who was not marked on a class the register was taken for counts as absent.
+
+Turn off **Count every kind of class** to count only some kinds, such as orientation
+classes. Classes turned off for attendance on the register are never counted.
+
+## Periods
+
+Turn on **Split into periods** when the term is marked in parts, such as before the
+midterm and before the final. Each period ends **on a date**, **when an assessment
+opens**, or **runs to the end**. A period that has not started yet is not counted.
+
+On the batch's **Attendance** tab, **Marks** shows each learner's marks per period.
+When a period is over, click **Finalise**: its marks are frozen, and later changes to
+the register no longer move them. **Reopen** unfreezes it and asks for a reason. Every
+finalise and reopen is kept in **History**.
+
+## A minimum attendance to sit an exam
+
+Under **Minimum attendance to sit assessments**, set **Minimum attendance (%)** and
+choose the quizzes and vivas it applies to. A learner below it cannot start those
+quizzes or book those vivas; they are told their attendance and what is needed.
+
+To let one learner sit anyway, open **Marks**, then **Exceptions**, choose the learner
+and give a reason. Taking an exception away keeps the record.
+
+## What the learner sees
+
+Once the item is **Published**, learners see their attendance marks on their
+attendance card: the marks so far, each period's marks, and how they are worked out.
+Where results are held until a results date, the marks wait for it too.
+
+## Common questions
+
+<Accordions type="single">
+  <Accordion title="I corrected the register. Do the marks change?">
+    Yes, for any period that is not finalised. A finalised period keeps its frozen
+    marks until you reopen it.
+  </Accordion>
+  <Accordion title="Does a make-up class count twice?">
+    No. A class held instead of another is counted once, through the class that
+    replaced it.
+  </Accordion>
+  <Accordion title="Can I use the same attendance item for every batch?">
+    Yes. Put it in the course's curriculum and each batch's marks come from that
+    batch's own register.
+  </Accordion>
+</Accordions>
+
+## Related pages
+
+<Cards>
+  <Card title="Batch attendance" description="The register, check-in, import and the low-attendance alert." href="/docs/knowledgebase/courses/batch-attendance" />
+  <Card title="Weighted grading" description="Giving attendance its share of the grade." href="/docs/knowledgebase/progress-grading/weighted-grading" />
+  <Card title="Vivas" description="Oral and practical assessments." href="/docs/knowledgebase/assessments/vivas" />
+</Cards>
