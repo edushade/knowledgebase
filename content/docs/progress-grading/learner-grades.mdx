@@ -47,6 +47,53 @@ correction that matters, run **Calculate All Grades** on the programme so the su
 semester and final results all agree.
 </Callout>
 
+## Awarding a different result
+
+Correcting a mark changes what the learner scored. Sometimes that is not what you want:
+the marks are right, and the **result** is the thing your academy has decided
+differently — an appeal upheld, a board's decision, a learner a fraction under the pass
+mark.
+
+The row's **Set the result** action records that. The marks stay exactly as they are;
+the final result, the grade letter, the pass or fail, the marksheet and the certificate
+all follow the figure you enter. The **Result** column then shows both — the awarded
+figure, and the calculated one struck through beside it.
+
+See [Setting a result by hand](/docs/knowledgebase/progress-grading/setting-a-result).
+
+## When the learner asks first
+
+Often you are on this screen because a learner told you their result is wrong. You can
+give them a form to do that in, instead of a phone call: switch it on for the programme
+and an **Asked** label appears next to the name of anyone who has written in. Click it to
+read what they sent, with their result at the top and **Set the result** one press away.
+
+See [Result enquiries](/docs/knowledgebase/progress-grading/result-enquiries).
+
+## Narrowing the list
+
+A finished batch is a long list, and the question you arrive with is usually about a few
+people in it. Two filters sit above the roster:
+
+| Filter | What it finds |
+|---|---|
+| **Result** | Everyone whose result falls between two figures — type **49** and **50** for the learners sitting on a pass line. Either end on its own is enough: **50** in the first box alone means "50 and above". Both ends are included. |
+| **Enquiry** | Everyone who has written in about their result: **Asked** for all of them, **Not handled yet** for the ones still waiting, **Handled** for the ones you have finished with. |
+
+They narrow together, which is the useful question: *who sat just under the pass mark
+and has written to us about it?*
+
+The **Result** filter reads the figure on the row, so a result you awarded by hand is the
+one it matches — a learner shown at 85 answers a search for 85, not for the figure their
+marks came to. The filters are kept in the page address, so a view you use often can be
+bookmarked.
+
+<Callout type="info">
+**Enquiry** appears only on a programme that offers the form. If you cannot see it,
+switch the channel on first — see
+[Result enquiries](/docs/knowledgebase/progress-grading/result-enquiries).
+</Callout>
+
 ## Recalculating everyone
 
 **Calculate All Grades**, on the programme's learner grades screen, runs the current
@@ -84,6 +131,25 @@ Run **Calculate All Grades**. Results above the assessment level are stored as t
 calculated, not worked out afresh each time they are read.
 </Accordion>
 
+<Accordion title="A learner's result does not match their marks at all.">
+Look at the **Result** column. If a second figure is struck through beside it and the
+row is labelled **Set by hand**, the result was awarded rather than calculated — hover
+the label for the note. See
+[Setting a result by hand](/docs/knowledgebase/progress-grading/setting-a-result).
+</Accordion>
+
+<Accordion title="How do learners tell us a result is wrong?">
+Through a form, if you switch one on for the programme. Their message then arrives on
+this screen, flagged on their own row. See
+[Result enquiries](/docs/knowledgebase/progress-grading/result-enquiries).
+</Accordion>
+
+<Accordion title="I filtered by result and a learner I expected is missing.">
+The filter reads the result as the row shows it. If that learner's result was awarded by
+hand, search for the awarded figure — the calculated one struck through beside it is not
+what the filter matches. A learner with no result at all is in no range.
+</Accordion>
+
 <Accordion title="An assignment is submitted but has no mark.">
 It is waiting for someone to mark it. The programme's assignment submissions screen is
 the queue. See [Assignment submissions](/docs/knowledgebase/assessments/assignment-submissions).
@@ -104,4 +170,6 @@ are separate permissions. See
   <Card title="Grading quizzes" description="Marking what is waiting, and fixing a bad answer key." href="/docs/knowledgebase/assessments/grading-quizzes" />
   <Card title="Transcripts and results" description="The document these figures end up on." href="/docs/knowledgebase/progress-grading/transcripts" />
   <Card title="GPA and results" description="How the levels stack up." href="/docs/knowledgebase/progress-grading/gpa-and-results" />
+  <Card title="Setting a result by hand" description="Awarding a final result the calculation did not produce." href="/docs/knowledgebase/progress-grading/setting-a-result" />
+  <Card title="Result enquiries" description="Letting learners question their result, and answering it here." href="/docs/knowledgebase/progress-grading/result-enquiries" />
 </Cards>
