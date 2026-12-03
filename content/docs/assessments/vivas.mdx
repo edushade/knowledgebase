@@ -28,6 +28,10 @@ see changes; everything else works the same way.
 | **Record absent when a slot passes unmarked** | After the slot ends and the **Grace period (minutes)**, a learner not marked is recorded absent. Off by default. |
 | **Make-ups** | **No make-ups**, **On request, after staff approve**, or **Given automatically to anyone absent**. |
 | **Remind learners** | Reminders before each learner's time, from **2 days before** to **15 minutes before**. |
+| **Remind examiners** | Reminders before each examiner's sitting. See [Reminders for examiners](#reminders-for-examiners). |
+| **Send examiners their day's agenda** | Each examiner gets the day's learners and times at 7:00 AM on a day they examine. Off by default. |
+| **When learners see their result** | See [When learners see their result](#when-learners-see-their-result). |
+| **Online meetings** | See [Zoom and Google Meet meetings](#zoom-and-google-meet-meetings). |
 
 ## Marking: criteria, remarks and examiners
 
@@ -70,6 +74,61 @@ of each screen, for example **Times are in Asia/Dhaka (GMT+6)**. A sitting you e
 for 9:00 AM shows 9:00 AM to every member of staff, wherever they are. It is the same
 time zone the batch attendance tab uses.
 
+## Zoom and Google Meet meetings
+
+Under **Online meetings**, a viva can create its meetings for you:
+
+- **None, or a link I type in “Where”**: as before, learners see the place or link you
+  type. This is the default.
+- **Create a meeting for each slot**: every slot gets its own Zoom meeting or Google Meet
+  call, and so does a time you give one learner.
+- **Create one meeting for each day**: one meeting covers all the slots on a day, from the
+  first to the end of the last.
+
+Choose **On** (**Zoom** or **Google Meet**) and a **Host**. For a meeting per slot, the
+slot's first examiner hosts it when their Zoom or Google account is connected; otherwise
+the host you chose does. If nobody can host, the save stops and says so; connect an
+account under <Path>Settings > Integrations > Conferencing</Path>, or choose another host.
+
+Meetings follow the timetable: generating slots creates them, removing a slot removes its
+meeting, a later sitting on the same day stretches the day's meeting, and deleting the
+viva or setting **Online meetings** back to **None** removes the meetings still to come.
+A make-up time gets a meeting too. Each slot on **Timetable** shows its meeting link, and
+**Learners** shows **Join the meeting** beside each time. Learners see their own
+**Join the viva** button, with the passcode where there is one, as soon as they have a time.
+
+## Reminders for examiners
+
+With **Remind examiners** on, each examiner gets one message before each sitting (by
+email, push and their inbox), listing the learners they examine in it and their times. A
+break of more than an hour between learners starts a new sitting with its own reminder.
+Examiners are the slot's examiners, else the viva's; on a viva with no examiners at all,
+the instructors of the learner's batch (or its course) get the reminders instead.
+
+When a learner asks for a make-up, the same people are told straight away, with the
+learner's reason, so the request does not wait until someone opens the viva.
+
+## When learners see their result
+
+**When learners see their result** decides when a marked result shows to the learner:
+
+- **With the programme's results** (the default): as before, when the course's or
+  semester's results date allows.
+- **As soon as it's marked**.
+- **On a date**: pick the day and time.
+- **When we publish it**: results stay hidden until you publish them.
+
+Your programme's result date still applies whatever you choose: a result never shows
+before the course's or semester's results date. With any choice other than the default,
+learners are told by email and push when their result is ready. Until then the result
+does not show in their grades or transcript either.
+
+To publish, open **Learners**. The bar above the list shows how many results are
+published; choose **Publish all results**, or **Publish result** on one learner to
+publish in waves. A panel result waiting for moderation, or a learner not marked yet, is
+not published; you are told how many. **Withdraw all** or **Withdraw result** hides a
+result again. Each publish and withdrawal is kept in the learner's **History**.
+
 ## Marking a learner
 
 On **Learners**, open a learner to enter their marks, remarks and **Feedback for the
@@ -110,7 +169,8 @@ they are told their attendance and what is needed instead of a booking button.
 <Accordions type="single">
   <Accordion title="Will my existing vivas change?">
     No. A viva with no criteria and the default settings works exactly as before: one
-    mark, set by one examiner, no automatic absences and no reminders.
+    mark, set by one examiner, no automatic absences, no reminders, results shown with the
+    programme's results, and no meetings created.
   </Accordion>
   <Accordion title="Who can see staff-only remarks?">
     Only staff. Learners see only remarks marked **Shown to the learner with their
