@@ -66,7 +66,8 @@ save clicks on a large batch, and each learner can have a **Note (optional)**.
 
 The register also suggests a mark where it knows something:
 
-- a learner who joined the class's live lesson while it ran is suggested present;
+- a learner who joined the class's live lesson while it ran is suggested present (with
+  time in the meeting tracked, the time they stayed decides, see below);
 - a learner who checked in (below) shows their check-in;
 - a learner who watched the class's recording afterwards is marked **Recording**.
 
@@ -91,6 +92,40 @@ the mark you gave them.
 With **Accept check-ins without checking** off, each check-in waits for you. The
 **Check-ins** tab shows them under **Waiting**; tick them and click **Accept** or
 **Reject**. A learner whose check-in you reject is told to talk to you.
+
+## Tracking time in the meeting
+
+For live classes on Zoom or Google Meet, the platform can read the meeting's attendance
+report after each class and show how long each learner stayed. Click **Settings** and
+turn on **Track time in the meeting (Zoom and Google Meet)** under **Live classes**. It is
+off until you turn it on, and only this batch is affected.
+
+What it needs:
+
+- **A meeting the platform created.** Turn on **Create the meeting for me** on the live
+  lesson (see [Lesson types](/docs/knowledgebase/courses/lesson-types)). A link you pasted
+  in yourself has no report we can read.
+- **A connected account.** The instructor's or the academy's Zoom or Google account, under
+  **Settings › Integrations › Conferencing**. A Google account connected before this option
+  existed has to be connected again, so Google lets us read attendance.
+- **For Zoom, a paid plan.** Zoom keeps attendance reports on Pro accounts and above only.
+- **Learners joining signed in.** We recognise a learner on Zoom by the email they are
+  signed in to Zoom with, and on Google Meet by the Google account they also use to sign in
+  here. People we cannot recognise (guests, phone callers, another account) are counted,
+  not matched. We never guess from the name someone typed.
+
+About ten minutes after a class ends, we read the report; if it is not ready yet, we try
+again over the next few hours. Then, on the register:
+
+- each learner found shows **In the meeting for N min**, and is suggested present if they
+  stayed at least the **Minimum time in the meeting**;
+- a learner who pressed **Join** but is not in the report shows **Joined, time not known**,
+  still as a suggestion for you to confirm;
+- a note at the top says when the report was read, or why there is none (for example,
+  Zoom needs a paid plan, or Google needs to be connected again).
+
+Turn on **Mark present from the meeting report** as well if you want the report to mark
+learners present itself instead of only suggesting it. Marks you gave are never changed.
 
 ## Importing marks
 
@@ -120,6 +155,11 @@ below it again.
   </Accordion>
   <Accordion title="Can I change a mark after the learner checked in?">
     Yes. A mark you give always wins over a check-in, a meeting report or a recording.
+  </Accordion>
+  <Accordion title="Why does a learner show “Joined, time not known”?">
+    They pressed **Join**, but the meeting's attendance report has no time for them. Usually
+    they joined without signing in, or signed in with a different email or Google account
+    than the one they use here. Check with them and mark them yourself.
   </Accordion>
   <Accordion title="Will turning on check-in change anything for my other batches?">
     No. Every setting here is for this batch only, and everything is off until you turn
