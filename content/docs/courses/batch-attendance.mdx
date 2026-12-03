@@ -93,6 +93,40 @@ With **Accept check-ins without checking** off, each check-in waits for you. The
 **Check-ins** tab shows them under **Waiting**; tick them and click **Accept** or
 **Reject**. A learner whose check-in you reject is told to talk to you.
 
+## Defaults from the course, and rules for one class
+
+You don't have to set these up batch by batch. A course or learning path can have
+**Attendance defaults** (on its **Settings** step, see
+[Course settings](/docs/knowledgebase/courses/course-settings)), and every batch of it
+follows them until the batch saves settings of its own.
+
+The top of the batch's **Settings** says which applies:
+
+- **This batch follows the attendance defaults of the course …** — change the defaults
+  and this batch changes with them. Saving here gives the batch settings of its own.
+- **This batch has settings of its own** — changes to the defaults don't reach it.
+  **Use the course's defaults again** puts it back on them.
+
+One class can also be different from the rest of its batch: a late start for a guest
+lecture, a code only for the exam class, a shorter minimum for a short class. Open
+**Add a class** or **Edit class** and expand **Attendance rules for this class**. Each
+rule shows **Uses the batch rule** until you change it, then **Changed for this class**
+with the batch's value beside it and **Reset to the batch rule**. A class can change:
+
+| Rule | For this class |
+|---|---|
+| **Learners can check in** | Open check-in for this class only, or close it for this class. |
+| **Check-in opens (minutes before)** / **Check-in closes (minutes after)** | A different check-in window. |
+| **Late after (minutes)** | A different late time. Leave it empty to mark nobody late in this class. |
+| **Ask for a code** | Ask for the code in this class only, or not in this class. |
+| **Check in only near the class** | Uses the place set in the batch's settings. |
+| **Minimum time in the meeting (minutes)** | How long a learner must stay in this class's meeting to be suggested present. |
+
+Only the rules you change are kept for the class. Everything else keeps following the
+batch, so a later change to the batch still reaches the class. A make-up class starts
+with the rules of the class it replaces. **Counts for attendance** is set on the class
+as before.
+
 ## Tracking time in the meeting
 
 For live classes on Zoom or Google Meet, the platform can read the meeting's attendance
@@ -163,8 +197,14 @@ below it again.
     than the one they use here. Check with them and mark them yourself.
   </Accordion>
   <Accordion title="Will turning on check-in change anything for my other batches?">
-    No. Every setting here is for this batch only, and everything is off until you turn
-    it on.
+    No. A batch's own settings are for that batch only, and everything is off until you
+    turn it on. To change every batch of a course at once, change the course's
+    **Attendance defaults**: they reach the batches that have no settings of their own.
+  </Accordion>
+  <Accordion title="Can attendance open a quiz or a video?">
+    Yes. On the course's **Drip Schedule**, an item can need an attendance percentage or
+    one class attended before it opens. See
+    [Drip scheduling](/docs/knowledgebase/enrollment-access/drip-scheduling).
   </Accordion>
 </Accordions>
 
