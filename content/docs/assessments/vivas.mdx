@@ -1,0 +1,132 @@
+---
+title: "Vivas"
+description: "Oral exams, practicals and presentations: set up the marking, build a timetable, mark on a panel, and handle learners who miss their time."
+---
+
+A viva is any assessment a person marks while the learner is in front of them: an oral
+exam, a practical, a presentation or a performance. You set what is marked, give each
+learner a time, mark them, and the result counts in the grade like a quiz.
+
+<WhoCan roles="Admin, Instructor" />
+
+## Where vivas live
+
+<Path>Teach > Vivas</Path> lists every viva. Place a viva in a course's or batch's
+curriculum so its learners sit it and its result reaches their grade.
+
+## Setting up a viva
+
+When you create a viva you choose its **Kind**: **Viva**, **Practical exam**,
+**Presentation**, **Performance assessment** or **Assessment**. Only the name learners
+see changes; everything else works the same way.
+
+| Setting | What it does |
+|---|---|
+| **Out of** / **Pass mark** | The total and the pass line. With criteria, the criteria add up to the total. |
+| **Who marks** | **One examiner**, or a panel: **average of their marks**, **each marks a part, added up**, or **the highest mark counts**. |
+| **Flag for moderation at a gap over** | On a panel, when examiners' marks differ by more than this, the result stays provisional until someone settles it. Leave it empty never to flag. |
+| **Record absent when a slot passes unmarked** | After the slot ends and the **Grace period (minutes)**, a learner not marked is recorded absent. Off by default. |
+| **Make-ups** | **No make-ups**, **On request, after staff approve**, or **Given automatically to anyone absent**. |
+| **Remind learners** | Reminders before each learner's time, from **2 days before** to **15 minutes before**. |
+
+## Marking: criteria, remarks and examiners
+
+Open the viva and choose **Marking**:
+
+- **Criteria** split the marks, for example Theory 10 and Recitation 10. Examiners
+  give marks per criterion and the total is added up for them. Once anyone has been
+  marked, you can rename and reorder criteria but not add, remove or re-weight them.
+- **Remarks** are structured comments, such as a list of letters to correct or a
+  choice from a list. For **Pick one** or **Pick any**, type each choice and press
+  Enter. Tick **Shown to the learner with their result** for the ones learners should
+  see. **Save as template** keeps a set for reuse on any viva.
+- **Examiners** are the people who mark. An examiner whose access is limited to their
+  own programmes sees and marks only the learners they examine. Each examiner needs a
+  role that can schedule and mark vivas; without it they can't enter marks, and a panel
+  result waits for them. Check their role under <Path>People > Roles & Permissions</Path> (**Schedule and Mark Vivas**) before the viva.
+  The examiner list offers your staff only, and anyone on it whose role can't mark vivas is
+  shown with a warning until you give them a role that can or remove them.
+
+Only staff who can manage vivas can change this tab; others see it read-only.
+
+## The timetable
+
+Choose **Timetable** and click **Generate slots**. Add one or more **Sittings** (the
+times the viva runs), any **Breaks**, the **Minutes each** and **Minutes between slots**,
+and choose **How examiners sit**: **Each examiner sees learners separately, at the same
+times**, or **Examiners sit together as one panel**. Then choose how learners get a slot:
+
+- **Give every learner without a time a slot, in name order**,
+- **Let learners pick a slot themselves**, or
+- **Leave the slots open for now**.
+
+You can still give any learner a time of their own from **Learners**.
+
+An empty slot whose time has passed reads **Passed with nobody booked**; it no longer
+counts as open, because nobody can be given a time that has gone.
+
+All viva times on the admin screens are in your academy's time zone, named at the top
+of each screen, for example **Times are in Asia/Dhaka (GMT+6)**. A sitting you enter
+for 9:00 AM shows 9:00 AM to every member of staff, wherever they are. It is the same
+time zone the batch attendance tab uses.
+
+## Marking a learner
+
+On **Learners**, open a learner to enter their marks, remarks and **Feedback for the
+learner**, or tick **Did not attend**, which counts as zero. On a panel, each examiner
+enters their own marks, and sees them again when they reopen the learner; the result counts once everyone on the learner's panel has
+marked. When their marks are further apart than the viva allows, the result shows
+**Examiners disagree**, with its total marked **provisional**. Until it is settled
+there is no pass or fail, it does not count in the learner's grade, and the learner
+sees their result as still to come. Choose **Moderate result**, set the marks and say
+why; the result then counts as usual.
+
+**History** shows everything that happened to a learner's viva: their time, marks,
+absence, make-up and moderation, and who did each.
+
+## Absence and make-ups
+
+When make-ups are offered on request, a learner recorded absent can ask for one from
+their viva page. The request shows on **Learners** as **Asked for a make-up**; choose
+**Grant a make-up** or **Refuse the make-up**. A granted make-up is a second time on
+the same viva, and its mark replaces the absence. The history keeps the absence.
+
+To give the make-up a time, choose **Change time** on the learner. The dialog offers the
+next free slot still to come, not the one they missed; pick another slot or **A time of
+its own** if you prefer.
+
+## What the learner sees
+
+Learners see the viva's kind, their time and place, and, where they pick their own, the
+open slots. Times are shown in the learner's own time zone. Once the result is released
+they see their marks per criterion and the remarks you chose to show them. In the
+programme's list of items, the viva shows their mark (for example **45 / 50**) once it
+is released, **Result coming soon** while it is marked but held, and **Not marked yet**
+before that. If a viva needs a minimum attendance they do not have,
+they are told their attendance and what is needed instead of a booking button.
+
+## Common questions
+
+<Accordions type="single">
+  <Accordion title="Will my existing vivas change?">
+    No. A viva with no criteria and the default settings works exactly as before: one
+    mark, set by one examiner, no automatic absences and no reminders.
+  </Accordion>
+  <Accordion title="Who can see staff-only remarks?">
+    Only staff. Learners see only remarks marked **Shown to the learner with their
+    result**, and only once results are released.
+  </Accordion>
+  <Accordion title="Can I remove a result entered by mistake?">
+    Yes, with **Remove result**. It removes every examiner's marks and remarks for that
+    learner and keeps a line in the history. An examiner limited to their own learners
+    can remove only a result no other examiner on the panel has marked.
+  </Accordion>
+</Accordions>
+
+## Related pages
+
+<Cards>
+  <Card title="Attendance marks" description="A minimum attendance to sit a viva." href="/docs/knowledgebase/progress-grading/attendance-marks" />
+  <Card title="Weighted grading" description="Giving the viva its share of the grade." href="/docs/knowledgebase/progress-grading/weighted-grading" />
+  <Card title="Make-up assessments" description="Make-ups for quizzes and assignments." href="/docs/knowledgebase/assessments/makeup-assessments" />
+</Cards>

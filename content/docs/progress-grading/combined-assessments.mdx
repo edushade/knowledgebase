@@ -1,0 +1,64 @@
+---
+title: "Combined Assessments"
+description: "Count a written paper and an oral as one assessment in the grade, with each part's marks deciding its share."
+---
+
+Some exams are sat in parts: a written paper of 40 marks and an oral of 60, say, that
+together make one midterm. A combined assessment counts those parts as one line in
+the grade, with one weight, and prints as one line on the marksheet.
+
+<WhoCan roles="Admin" />
+
+## Making one
+
+On the programme's **Grading** tab, open the weights editor and find **Combined
+assessments**. Click **Combine assessments**, give it a **Name**, and add each part
+with **Add a part**: choose the assessment and give its **Marks**. Where weights are
+set per term, choose the **Term** too.
+
+The combined assessment then takes one weight in the list, like any other assessment.
+Its parts show **Counted in …** instead of a weight of their own, so nothing is counted
+twice.
+
+## How the score is worked out
+
+Each part's percentage is weighted by its marks. A learner with 30 of 40 on the
+written paper (75%) and 45 of 60 on the oral (75%) scores 75% on the midterm; with 40 of
+40 and 30 of 60 they score 70%.
+
+A part not marked yet is left out, unless the programme uses **Treat Ungraded Items as
+Zero**, when it counts as zero.
+
+An alternative assessment can be a part: whichever alternative the learner sat is
+used.
+
+## On the marksheet
+
+The combined assessment prints as one line. Turn on **Print the parts** to name its
+parts beside it, for example "Midterm (Written 40 + Viva 60)". **Printed as (optional)**
+gives a part a shorter name for printing.
+
+## Common questions
+
+<Accordions type="single">
+  <Accordion title="Do the parts need weights of their own?">
+    No. Saving a combined assessment removes its parts' own weights, and a part cannot
+    be given one again while it is in the group.
+  </Accordion>
+  <Accordion title="I changed a combined assessment. When do grades update?">
+    The next time grades are calculated for the programme, or when a learner is next
+    marked on any of its assessments.
+  </Accordion>
+  <Accordion title="Does this work without weights?">
+    No. Combined assessments apply when the programme uses weights. Without them, each
+    part is counted on its own.
+  </Accordion>
+</Accordions>
+
+## Related pages
+
+<Cards>
+  <Card title="Weighted grading" description="How weights share the grade." href="/docs/knowledgebase/progress-grading/weighted-grading" />
+  <Card title="Alternative assessments" description="Two assessments, one slot." href="/docs/knowledgebase/assessments/alternative-assessments" />
+  <Card title="Marksheets" description="The document that prints these lines." href="/docs/knowledgebase/progress-grading/marksheets" />
+</Cards>

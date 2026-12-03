@@ -1,0 +1,136 @@
+---
+title: "Batch Attendance"
+description: "Take the register for a batch's classes, let learners check in, import marks from a spreadsheet, and see who is falling behind."
+---
+
+Every batch has its own register. You add the batch's classes, mark each learner
+present, late, absent or excused, and the register keeps the record. From there you can
+turn attendance into marks, hold back learners whose attendance is too low to sit an
+exam, and warn learners before that happens.
+
+<WhoCan roles="Admin, Instructor" />
+
+## Where the register lives
+
+Open the batch and choose the **Attendance** tab. Instructors reach their batches from
+<Path>Teach > My Cohorts</Path>. The tab has three views:
+
+| View | What it shows |
+|---|---|
+| **Classes** | Every class, with whether the register was taken. Filter by **Past classes**, **Upcoming classes** or **All classes**. |
+| **By learner** | Each learner's counts of **Present**, **Late**, **Absent**, **Excused** and **Recording**. **Classes from** and **To** limit it to a period (both days included), or choose **Whole term**. **Download Excel** then covers the same period. Open a learner for every class, their mark, how it was taken and who confirmed it. |
+| **Marks** | The attendance marks each learner has earned. See [Attendance marks](/docs/knowledgebase/progress-grading/attendance-marks). |
+
+All dates and times on the tab are in your academy's time zone, which the tab names at
+the top. A class you add for 10:00 shows 10:00 to every member of staff, wherever they are.
+The Excel file from **Download Excel** uses the same clock, including the time it was
+exported.
+
+Learners see class times in their own time zone, the same on their programme page, their
+attendance card and their calendar. A class at 10:00 in an academy on UTC shows as
+4:00 PM to a learner in Dhaka, and a class late on Saturday can show as Sunday to a
+learner further east.
+
+## Adding a class
+
+Click **Add a class**, choose the **Day** from the calendar, then the **Starts** and
+**Ends** times. **Ends** is optional: without it, the class runs the batch's usual length.
+The end has to be after the start. Two settings decide how the class counts:
+
+- **Kind of class** — **Regular class**, **Orientation**, **Practice**, **Revision**, **Exam**,
+  or **Another kind…** you name yourself (for example, a mock test). Attendance marks can be set to count only some kinds.
+- **Counts for attendance** — turn this off for an optional class nobody should be
+  marked down for. The class shows **Doesn't count**.
+
+**Held instead of** makes the class a replacement. Choose the class it replaces: that
+class is cancelled, and the learners' attendance is counted once, through the new one.
+To add a replacement for a class that is already on the list, open the class's menu
+and choose **Add a make-up class**. The list then shows **Made up on** with the date of
+the new class under the old one, and a **Make-up** label on the new one; click the date
+to open that class.
+
+**Edit class** changes any of these later. For a class you added yourself, it also
+changes the day and times. A class from the batch's class days or a live lesson keeps
+their time: change the batch or the lesson to move it.
+
+## Cancelling a class
+
+Open the class's menu and choose **Cancel class**. You can give a **Reason**, which is
+shown with the class on the list. A cancelled class stops counting towards attendance.
+**Restore class** brings it back.
+
+## Taking the register
+
+Open a class and mark each learner. **Mark everyone present** and **Mark the rest absent**
+save clicks on a large batch, and each learner can have a **Note (optional)**.
+
+The register also suggests a mark where it knows something:
+
+- a learner who joined the class's live lesson while it ran is suggested present;
+- a learner who checked in (below) shows their check-in;
+- a learner who watched the class's recording afterwards is marked **Recording**.
+
+You can always change a mark. A mark you give stands over anything the platform
+suggested.
+
+## Letting learners check in
+
+Click **Settings** and turn on **Learners can check in**. Learners then see a **Check in**
+button on their attendance card while a class is on. Once they have checked in, the card
+tells them so and that you will confirm it; once you have taken the register, it shows
+the mark you gave them.
+
+| Setting | What it does |
+|---|---|
+| **Opens (minutes before)** / **Closes (minutes after)** | When check-in is open around the class. |
+| **Late after (minutes)** | A check-in this long after the start is recorded as late. |
+| **Ask for a code** | Learners type the six-digit code you show. It changes every minute. Open the class's menu and choose **Show check-in code** to put the code and a QR code on screen. |
+| **Check in only near the class** | Learners must be within the distance you set (**Within (metres)**) of the place you give. |
+| **Accept check-ins without checking** | Check-ins go straight onto the register. Off by default. |
+
+With **Accept check-ins without checking** off, each check-in waits for you. The
+**Check-ins** tab shows them under **Waiting**; tick them and click **Accept** or
+**Reject**. A learner whose check-in you reject is told to talk to you.
+
+## Importing marks
+
+If attendance was taken on paper or in another system, click **Import** and choose
+**Download the template**. Fill in one row per learner and class, then upload it. You
+see every row first, with a sentence on any row that cannot be saved (an unknown email,
+a date with two classes and no time). Only the rows without a problem are saved.
+
+## Warning learners early
+
+In **Settings**, turn on **Tell learners and the batch** under **Low-attendance alert**.
+Set the percentage (**Below (%)**) and how many classes must have happened first
+(**After at least (classes)**). When a learner drops below it, we email them and the
+batch's instructors once. They are told again only if they recover and then drop
+below it again.
+
+## Common questions
+
+<Accordions type="single">
+  <Accordion title="Does a learner who was never marked count as absent?">
+    Yes, for any class the register was taken for. Classes the register was not taken
+    for are not counted at all.
+  </Accordion>
+  <Accordion title="A learner watched the recording. Do they get credit?">
+    They are marked **Recording**. How much a recording is worth is set on each
+    attendance marks item: anything from a full class to nothing.
+  </Accordion>
+  <Accordion title="Can I change a mark after the learner checked in?">
+    Yes. A mark you give always wins over a check-in, a meeting report or a recording.
+  </Accordion>
+  <Accordion title="Will turning on check-in change anything for my other batches?">
+    No. Every setting here is for this batch only, and everything is off until you turn
+    it on.
+  </Accordion>
+</Accordions>
+
+## Related pages
+
+<Cards>
+  <Card title="Attendance marks" description="Turn the register into marks in the grade." href="/docs/knowledgebase/progress-grading/attendance-marks" />
+  <Card title="Cohorts and batches" description="Making a batch and what each field does." href="/docs/knowledgebase/courses/cohorts" />
+  <Card title="Vivas" description="Oral and practical assessments, which can need a minimum attendance." href="/docs/knowledgebase/assessments/vivas" />
+</Cards>
