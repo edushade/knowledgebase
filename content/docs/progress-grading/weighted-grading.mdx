@@ -28,6 +28,25 @@ are.
 If you set no weights at all, the programme falls back to a plain average — every item
 counting the same.
 
+### A programme with terms
+
+**The 100% is for the whole programme, not for each term.** Every term's weights together
+make 100%. Each term's header shows its share — "30% of the programme" — and the total
+under the list shows every term side by side, so a split that went wrong is easy to spot.
+
+| Term | Subject | Weight |
+|---|---|---|
+| Semester 1 | Course A | 15% |
+| Semester 1 | Attendance | 5% |
+| Semester 1 | Midterm | 30% |
+| Semester 2 | Course B | 50% |
+| | **Total** | **100%** |
+
+Giving each term its own 100% (30 + 10 + 60, then 100) adds up to 200%, and the editor
+will not save it. You do not lose anything by sharing: a term's own result is still worked
+out on its own scale. Semester 1 above carries 50% of the programme, and a learner who
+scores full marks in it still gets 100% for the semester.
+
 ## Letting the editor do the arithmetic
 
 Typing twelve weights that come to exactly 100% by hand is miserable, so the editor can
@@ -120,6 +139,8 @@ programme's learner grades screen so everyone is judged by the new weights.
 <Accordion title="Save is greyed out.">
 The total is not exactly 100%. The editor shows the running total and how far off it is.
 If bonus items are in play, only the items marked **Full** count towards that 100%.
+In a programme with terms, the 100% is shared by all of them — see
+[A programme with terms](#a-programme-with-terms).
 </Accordion>
 
 <Accordion title="The editor keeps changing weights I did not touch.">
