@@ -2,5 +2,5 @@
   "title": "Settings",
   "icon": "Settings",
   "defaultOpen": true,
-  "pages": ["index", "control-panel", "integrations", "holidays", "date-filters"]
+  "pages": ["index", "control-panel", "integrations", "zoom", "holidays", "date-filters"]
 }

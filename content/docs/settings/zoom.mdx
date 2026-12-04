@@ -1,0 +1,230 @@
+---
+title: "Zoom"
+description: "Connect Zoom so Edushade creates the meetings for your live classes, events, vivas and bookings, and how to remove it again."
+---
+
+Connect your Zoom account and Edushade creates the Zoom meeting for each live class,
+event, viva sitting and booking for you. Learners get the join link where they already
+look, and the meeting moves with the class when you change it. This page covers adding
+the Zoom app, using it, and removing it.
+
+<WhoCan roles="Admin" />
+
+## What the Zoom app does
+
+Once Zoom is connected:
+
+- **Meetings are created for you.** With **Create the Zoom meeting for me** turned on, a
+  live class, event or viva gets its Zoom meeting when you save it. A booking on a meeting
+  plan that uses Zoom gets its own meeting too.
+- **Meetings follow your changes.** Move a class, change its length or rename it, and the
+  Zoom meeting changes with it and keeps its link. Delete the class and the meeting is
+  removed from Zoom.
+- **Learners see the join link.** It appears on the live class, the event, the viva and the
+  booking confirmation. You never paste a link by hand.
+- **Time in the meeting, if you want it.** A batch that turns on attendance tracking gets,
+  after each class, how many minutes each learner spent in the meeting. Your staff still
+  confirm every mark.
+
+Edushade only works with the meetings it created. It does not record meetings, and it
+does not read chat, audio or video.
+
+## What you need
+
+- **A Zoom account.** Any plan creates meetings.
+- **For attendance tracking, a paid Zoom plan (Pro or higher).** Zoom only keeps the list of
+  who joined a past meeting for paid accounts.
+- **Learners signed in to Zoom with the email they use on your academy.** That email is how
+  we recognise a learner in the meeting. Guests, phone callers and people signed in with
+  another email are counted but not matched to anyone.
+
+## Adding the Zoom app
+
+<Steps>
+<Step>
+### Open Conferencing
+
+Go to <Path>Settings > Integrations</Path> and choose **Conferencing**. Zoom is shown as two
+numbered steps: **Zoom app** and **Connect Zoom**.
+</Step>
+<Step>
+### Click Connect
+
+Under **Connect Zoom**, click **Connect**. You are sent to Zoom.
+</Step>
+<Step>
+### Sign in to Zoom
+
+Sign in with the Zoom account the meetings should be created on (see
+[Whose account to connect](#whose-account-to-connect) below).
+</Step>
+<Step>
+### Review the permissions and click Allow
+
+Zoom lists what Edushade is asking for (see [Permissions](#permissions)). Click **Allow**.
+You come back to Edushade, and the card shows **Connected as** your Zoom email.
+</Step>
+</Steps>
+
+### Whose account to connect
+
+Meetings are created on the account of the person who hosts them:
+
+- **Live classes** go on the first instructor's Zoom account if they have connected one,
+  and otherwise on the academy's.
+- **Events** go on the primary speaker's account, or the academy's.
+- **Vivas** go on the slot's first examiner's account, or the host you choose.
+- **Bookings** go on the host's account.
+
+For most academies, the simplest setup is one academy Zoom account, connected once by an
+admin. Instructors who want classes on their own Zoom account sign in to Edushade and
+connect it the same way.
+
+### Using your own Zoom app (optional)
+
+The **Zoom app** step shows **Shared app** when you connect through Edushade's own Zoom
+app, which most academies do. If your organisation needs connections to go through a
+Zoom app it owns, click **Use your own app** and enter that app's Client ID and Client
+Secret. **Test credentials** checks them. Connect Zoom again afterwards so the connection
+goes through your app.
+
+## Using Zoom in Edushade
+
+### Live classes, events and vivas
+
+- **Live class:** on a **Live** lesson, choose **Zoom** as the **Live Session Provider** and
+  turn on **Create the Zoom meeting for me**. When you save, the link fills in **Meeting
+  Link**. See [Lesson types](/docs/knowledgebase/courses/lesson-types).
+- **Event:** choose **Zoom** as the **Medium Type** and turn on **Create the Zoom meeting
+  for me** on the Schedule step. See [Events](/docs/knowledgebase/bookings/events).
+- **Viva:** under **Online meetings**, choose **Create a meeting for each slot** or
+  **Create one meeting for each day**, then **Zoom** and a **Host**. See
+  [Vivas](/docs/knowledgebase/assessments/vivas).
+- **Booking:** a meeting plan whose medium is Zoom creates a meeting for each booking. See
+  [Calendar and Conferencing](/docs/knowledgebase/bookings/integrations).
+
+On Zoom, a lesson password of up to 10 characters becomes the meeting's passcode.
+Otherwise Zoom sets one, and learners see that one.
+
+Turning **Create the Zoom meeting for me** off leaves the meeting and its link as they
+are. From then on you manage them yourself in Zoom.
+
+### Tracking time in the meeting
+
+Open the batch, choose the **Attendance** tab, click **Settings** and turn on **Track time
+in the meeting (Zoom and Google Meet)**. It is off until you turn it on, and only that
+batch is affected.
+
+About ten minutes after a class ends, we read the meeting's participant list from Zoom. In
+the class register, each learner we recognised shows **In the meeting for N min** and is
+suggested present if they stayed at least the **Minimum time in the meeting**. A note at
+the top says when the list was read, or why there is none (for example, the Zoom account
+is not on a paid plan). Staff confirm the marks; a mark you give is never changed. See
+[Batch attendance](/docs/knowledgebase/courses/batch-attendance).
+
+## Removing the Zoom app
+
+You can remove it from Edushade, from Zoom, or both.
+
+### In Edushade
+
+1. Sign in as the person who connected Zoom, and go to <Path>Settings > Integrations</Path>
+   › **Conferencing**.
+2. On the Zoom card, open the **⋯** menu next to **Connect Zoom** and choose **Disconnect**.
+3. Confirm with **Disconnect**.
+
+### In Zoom
+
+1. Sign in to the [Zoom App Marketplace](https://marketplace.zoom.us/).
+2. Click **Manage**, then **Added Apps**.
+3. Find **Edushade** and click **Remove**.
+
+Removing it in Zoom cancels Edushade's access on Zoom's side. Disconnect in Edushade as
+well, so the card no longer shows **Connected**.
+
+### What happens when you remove it
+
+- **Existing meeting links keep working.** The meetings already created stay in your Zoom
+  account, and learners can still join them.
+- **Edushade stops using your Zoom account.** We no longer create, move or remove meetings
+  on it, and we no longer read participant lists from it.
+- **New classes do not get a Zoom meeting.** A class, event or viva with **Create the Zoom
+  meeting for me** on cannot be saved until a Zoom account is connected again. Turn the
+  switch off and paste a link yourself, or connect again.
+- **Meetings already created no longer follow your changes.** Move or delete a class and
+  you change its Zoom meeting yourself, in Zoom.
+- **The access Zoom gave us is never used again.** Disconnecting in Edushade marks it as
+  removed at once; it stays stored, encrypted, and is not used. Removing the app in Zoom
+  also cancels it on Zoom's side, so it cannot be used by anyone. To have it erased from
+  our records entirely, [contact us](https://www.edushade.com/contact-us).
+- **Your class records stay.** Meeting links on past classes, and the minutes already shown
+  in your registers, stay part of your academy's records.
+
+## What we access and store
+
+| What | When |
+|---|---|
+| Your Zoom account's email | When you connect, to show which account is connected. |
+| Each meeting's ID, join link and passcode | For meetings Edushade created, kept with the class, event, viva or booking. |
+| Who joined a past meeting, and when they joined and left | Only for batches with attendance tracking on, and only for meetings Edushade created. We keep each recognised learner's first join time and total minutes. People we cannot recognise are only counted. |
+
+We do not record meetings, and we do not read meeting chat, audio, video or transcripts.
+See our [privacy policy](https://www.edushade.com/privacy-policy).
+
+## Permissions
+
+When you connect, Zoom asks you to allow Edushade to:
+
+- view your Zoom user information (your name and email);
+- create, view, update and delete meetings;
+- view past meeting instances and their participants.
+
+The last one is used only for attendance tracking.
+
+## Common questions
+
+<Accordions type="single">
+
+<Accordion title="Do I need a paid Zoom plan?">
+Not to create meetings. Attendance tracking needs Pro or higher, because Zoom only lists
+the participants of past meetings on paid accounts. On a free account the register says
+so and you take attendance yourself.
+</Accordion>
+
+<Accordion title="A learner shows “Joined, time not known”.">
+They pressed **Join**, but they are not in Zoom's participant list under their email.
+Usually they joined without signing in to Zoom, or with a different email. Check with
+them and mark them yourself.
+</Accordion>
+
+<Accordion title="Saving a class says Zoom is not connected.">
+Neither the instructor nor the academy has a Zoom account connected. Connect one under
+<Path>Settings > Integrations</Path> › **Conferencing**, or turn off **Create the Zoom
+meeting for me** and paste a link yourself.
+</Accordion>
+
+<Accordion title="I deleted a meeting in Zoom by mistake.">
+Change the class's time or title and save. Edushade notices the meeting is gone and
+creates a new one with a new link.
+</Accordion>
+
+<Accordion title="Can I switch to a different Zoom account?">
+Yes. Disconnect, then connect again with the other account. Meetings already created stay
+on the old account.
+</Accordion>
+
+</Accordions>
+
+## Support
+
+Need help with the Zoom app? [Contact us](https://www.edushade.com/contact-us).
+
+## Related pages
+
+<Cards>
+  <Card title="Integrations" description="Everything else on the integrations screen." href="/docs/knowledgebase/settings/integrations" />
+  <Card title="Lesson types" description="Live lessons and the meeting switch." href="/docs/knowledgebase/courses/lesson-types" />
+  <Card title="Batch attendance" description="The register, and tracking time in the meeting." href="/docs/knowledgebase/courses/batch-attendance" />
+  <Card title="Vivas" description="Meetings for each slot or each day." href="/docs/knowledgebase/assessments/vivas" />
+  <Card title="Events" description="Live events with their own Zoom meeting." href="/docs/knowledgebase/bookings/events" />
+</Cards>
