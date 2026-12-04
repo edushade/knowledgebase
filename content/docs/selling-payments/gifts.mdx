@@ -1,6 +1,6 @@
 ---
 title: "Gifts"
-description: "Letting someone buy a course for another person, how the gift reaches them, and keeping track of every gift in Gifts & sponsorships."
+description: "Letting someone buy a course for another person, how the gift reaches them, what happens when they leave early, and keeping track of every gift in Gifts & sponsorships."
 ---
 
 A learner can pay for a course and give it to someone else. The person it is for gets a
@@ -15,24 +15,35 @@ Gifts are offered price by price. Open a course, learning path, batch, event or 
 edit its price, and switch on **Can be bought as a gift**. The checkout then shows
 **Buy as a gift** on that price.
 
-A gift is always paid in full. It cannot be offered on a subscription, a product, a
-price for selected learners, or a price for part of a programme.
+A gift is paid in one payment, never in instalments. With **Pay for part of a place** on,
+the buyer can pay part of it and the person it is for pays the rest — see
+[Paying for part of a place](/docs/knowledgebase/selling-payments/sponsorships#paying-for-part-of-a-place).
+A gift cannot be offered on a subscription, a product, a price for selected learners, or a
+price for part of a programme.
 
 The same price can also have **Allow sponsorship**, with the **Fewest places** and
 **Most places** one sponsorship may buy. This is how someone pays for several people's
-places at once.
+places at once — see [Sponsorships](/docs/knowledgebase/selling-payments/sponsorships).
 
 ## The academy's switches
 
 <Path>Settings > Control Panel > Payments</Path> has a **Gifts & sponsorships** section.
-Each switch saves as soon as you change it.
+Each setting saves as soon as you change it.
 
-| Switch | What it does | Default |
+| Setting | What it does | Default |
 |---|---|---|
 | **Gifts** | Learners can buy a course for someone else, on prices that allow it. Off hides **Buy as a gift** everywhere. | On |
 | **Anyone can sponsor places** | Signed-in visitors can pay for several people's places. Your team can always record a sponsorship. | Off |
 | **Send to a phone number** | A gift can be sent by text message or WhatsApp. Turn it on only once your academy has SMS or WhatsApp connected — we send through your own provider. | Off |
 | **Let the payer stay anonymous** | The person who paid can choose not to show their name to the person they paid for. | On |
+| **Pay for part of a place** | The payer can cover a fixed amount or a percentage. The person they pay for pays the rest before they are enrolled. | Off |
+| **Claim deadline (days)** | Days after payment until your team may give unclaimed places of a sponsorship to other people. Empty means no deadline. | Empty |
+| **Unused value when a sponsored learner leaves** | How much of a place is unused when its learner leaves early: **Pro rata by access left**, **Nothing once started**, or **Full value for a set time**. Your team can change the amount each time. | Pro rata |
+| **Full value for (days)** | Shown with **Full value for a set time**: the days from enrolment during which a learner who leaves frees the whole value. | 30 |
+| **When the rest is paid in instalments** | Shown with **Pay for part of a place**: whether the covered amount **Pays the first instalments** or **Lowers every instalment**. | Pays the first instalments |
+
+What each of the last five does is explained on
+[Sponsorships](/docs/knowledgebase/selling-payments/sponsorships).
 
 ## How a gift reaches the person it is for
 
@@ -77,8 +88,38 @@ For a place not yet claimed you can:
 - **Copy link** — a new link to pass on yourself. The link sent before stops working.
 - **Correct details** — fix a name, address or number without sending anything.
 
+When nobody has claimed a gift yet, **Cancel place** takes it back: its link stops
+working, and its value is refunded to the buyer or kept as credit. See
+[Cancelling a place nobody claimed](/docs/knowledgebase/selling-payments/sponsorships#cancelling-a-place-nobody-claimed).
+
+Above the list, the **Sponsorship pool** holds value your team kept for the academy from
+gifts and places that ended early or were cancelled. See
+[The sponsorship pool](/docs/knowledgebase/selling-payments/sponsorships#the-sponsorship-pool).
+
 Your team is told in their notifications when a gift is paid for. They can also have it
 by email by switching email on for it in your notification settings.
+
+## When the person leaves early
+
+If the person who claimed a gift is removed from the course, has their access withdrawn,
+or is moved to another course, the gift shows **Dropped**. We tell the buyer, and your team
+decides what happens to the unused part of it, worked out by your academy's rule:
+
+- **Credit** — to the buyer, to spend on their next purchase, or to the academy's
+  sponsorship pool;
+- **Give to another learner** — someone else claims the rest of it;
+- **Refund to the payer** — back the way they paid.
+
+We tell the buyer what was decided. The steps, the rule and who can decide are on
+[Sponsorships](/docs/knowledgebase/selling-payments/sponsorships#when-a-sponsored-learner-leaves).
+
+## Credit
+
+Credit is money you hold for a learner to spend at checkout: **Use my credit** takes it off
+what they pay. A buyer gets credit when your team credits them the unused part of a gift
+or a cancelled one. Learners see it under **Credit** in their dashboard; you see and adjust
+it on the learner's **Payments & Purchases** page. See
+[Learner credit](/docs/knowledgebase/selling-payments/sponsorships#learner-credit).
 
 ## Common questions
 
@@ -94,7 +135,14 @@ No. Once its payment is refunded the link says the gift is no longer available.
 </Accordion>
 
 <Accordion title="Can the buyer pay in instalments?">
-No. A gift is paid in full.
+No. A gift is paid in one payment. Where you allow part payment, the buyer can pay part
+and the person it is for pays the rest, in instalments where the price has a plan.
+</Accordion>
+
+<Accordion title="The buyer wants a refund, but the gift has been claimed.">
+A refund of their payment is refused while the gift is claimed or in use. If the person
+has left, decide the dropped gift instead: **Refund to the payer** returns the unused part.
+If it was never claimed, use **Cancel place**.
 </Accordion>
 
 </Accordions>
