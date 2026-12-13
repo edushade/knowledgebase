@@ -1,0 +1,196 @@
+---
+title: "Game Mode"
+description: "Turn a course into a game: XP for each step, levels, coins for a rewards shop, checkpoints, a checkpoint streak and a course leaderboard."
+---
+
+Game mode turns a course into a game. Learners earn XP for each step they finish, go up
+levels, collect coins to spend in a rewards shop, reach checkpoints and keep a streak
+going. It suits young learners, but any course can use it.
+
+It is off until you turn it on, first for your academy and then course by course.
+Courses you leave alone do not change.
+
+<WhoCan roles="Admin, Instructor" />
+
+## Turning it on
+
+1. **For your academy.** In <Path>Settings > Control Panel</Path>, under **Gamification >
+   Game mode**, switch on **Game mode enabled**. Two more settings appear:
+   **Daily goals learners choose from (XP a day)** (with none ticked, learners choose
+   from 10, 20, 30 and 50) and **Coins for a daily goal met** (5 unless you change it).
+2. **For each course.** Open the course. A **Game** tab is now there. Switch on
+   **Game mode** at the top.
+
+Turning the academy switch off pauses every game-mode course: nothing is awarded and
+learners see no XP, coins or leaderboards. What they earned is kept, and it all comes
+back when you switch it on again. Streaks are not broken by the pause.
+
+## What a step earns
+
+The **XP** group on the **Game** tab sets what each finished step earns. 0 earns nothing
+for that kind.
+
+| Kind | Earned when | Starts at |
+|---|---|---|
+| **Video** | A video lesson is finished. | 10 |
+| **Live class** | The learner is present (or late) at a class that was held. | 20 |
+| **Quiz** | A quiz is finished, when no pass mark is needed to complete it. | 15 |
+| **Assessment** | A quiz is passed, when its pass mark completes it. | 30 |
+| **Other content** | A text, PDF, audio or file lesson is finished. | 0 |
+| **Assignment** | An assignment is completed. | 0 |
+| **Checkpoint** | A checkpoint is reached. | 25 |
+
+**Quiz bonuses** add extra XP for a quiz done well, each paid once per quiz:
+**Perfect score** (every question right) and a **Run bonus** for a **Run of right
+answers** in a row. Set the run to 0 to turn that bonus off.
+
+Under **Coins and classes**, **Coins per checkpoint** sets the coins for each checkpoint
+reached (5 to start). **Count recorded classes** lets watching a class recording earn
+live-class XP.
+
+A step earns XP once. If staff reset a learner's step, its XP is taken back.
+
+## Levels
+
+A learner's level comes from all the XP they earn, across every game-mode course. You
+set the levels for the whole academy in <Path>Engage > Levels & Rewards</Path>, on the
+**Levels** tab: the **XP needed** for each level and the **Coins given** on reaching it.
+The **Learners now** column shows how many learners are at each level.
+
+Learners who already have enough XP for a level you add go up to it, without its coins.
+
+## The rewards shop
+
+Coins buy avatars, outfits and mascot items in the rewards shop. They buy nothing else,
+and nobody can buy coins with money.
+
+Add items on the **Rewards** tab of <Path>Engage > Levels & Rewards</Path> with **Add
+reward**: a **Name** (with an optional **Name in Bengali** and **Name in Arabic** for
+learners using those languages), a **Kind**, a picture, a **Price (coins)** and the level
+it **Unlocks at level**. A price of 0 makes the item free once the learner reaches that
+level. A learner wears one item of each kind at a time.
+
+**Archive** takes an item out of the shop. Learners who already have it keep it.
+**Restore** puts it back.
+
+## Checkpoints and the streak
+
+A checkpoint is a goal along the course, such as scoring 80% on a quiz, attending four
+live classes or finishing a unit. Reaching one earns checkpoint XP and coins, and keeps
+the learner's streak going.
+
+Add them in the **Checkpoints** group on the course's **Game** tab, or from any item's
+**Conditions** on the course's drip schedule (see
+[Drip scheduling](/docs/knowledgebase/enrollment-access/drip-scheduling)). A condition
+can lock its item, count as a checkpoint, or both. **Checkpoint name** is what learners
+see. Left empty, we describe the rule.
+
+A **daily checkpoint** is reached each day the learner finishes any item. Add it from
+the **Streak** group.
+
+The **Streak** group sets the checkpoint streak for this course:
+
+| Setting | What it does | Starts at |
+|---|---|---|
+| **Checkpoint streak** | Learners see their streak and their freezes on this course. | Off |
+| **Days allowed between checkpoints** | 1 means a checkpoint every day. From 1 to 14. | 1 |
+| **Earn a freeze every** | How many checkpoints earn a freeze. 0 means freezes are never earned. | 7 |
+| **Most freezes held** | Learners stop earning freezes at this number. From 0 to 5. | 2 |
+
+A freeze covers one missed day. When the learner misses the window and holds a freeze,
+we use it and the streak carries on. With no freeze left, the streak starts again.
+
+A game-mode course with its streak on uses this checkpoint streak instead of the
+academy's daily [learning streak](/docs/knowledgebase/progress-grading/learning-streaks).
+
+### Correcting a learner's streak
+
+**Learners' streaks** on the **Game** tab lists every learner's streak, last checkpoint
+and freezes. Open a learner to see their checkpoints and history, then:
+
+- **Restore streak** sets the streak to a number you choose. The learner gets a full
+  window from today to reach their next checkpoint.
+- **Give freezes** adds up to 5 at a time. The learner never holds more than the course
+  allows.
+
+Both ask for a **Reason**, which stays in the streak's history.
+
+## The course leaderboard
+
+Under **Leaderboard**, **Show the course leaderboard** ranks learners by the XP they
+earned in this course. **Rank by** chooses **This week's XP** (starting again every
+Monday) or **All XP**. It is on when a course goes into game mode.
+
+Learners see each other by a made-up name and an avatar, never their real name. A
+learner can hide themselves from leaderboards; they still see their own place. Staff see
+the XP board on the course's **Leaderboard** tab.
+
+## Badges
+
+With game mode on, three more badge rules appear in <Path>Engage > Badges</Path>:
+**Earn XP**, **Reach a level** and **Checkpoints**, each for one course or for all of
+them. A badge can also give coins. Badges must be turned on for these to be given.
+
+## One learner's game
+
+A learner's overview has a **Game** card for staff with the right permission. It shows
+their level, coins and **XP by course**, and their **Game history**. From there you can:
+
+- **Adjust coins**, with a reason.
+- Set their **Daily goal**, and lock it so the learner can't change it.
+- Hide them from leaderboards. A learner you hide can't show themselves again until you
+  show them.
+
+## What the learner sees
+
+On a game-mode course page and on their dashboard, a learner sees their level, XP,
+coins, daily goal and streak, and the checkpoints with how close they are. After each
+step a short celebration shows what they earned. A level reached or a daily goal met is
+celebrated too. **Rewards** on their dashboard holds their leaderboard name, the switch
+to show them on leaderboards, and the shop.
+
+When a checkpoint condition locks an item, the learner sees what opens it with their own
+figures. For example: "We open this once you score 80% or more on Unit 1 quiz. Your best
+so far is 65%."
+
+## Common questions
+
+<Accordions type="single">
+
+<Accordion title="Does game mode change marks, grades or certificates?">
+No. XP, levels, coins and streaks sit beside the course. Progress, grades, completion
+and certificates work exactly as before. A condition that locks an item does hold it,
+as any drip condition does.
+</Accordion>
+
+<Accordion title="Can a learner see other learners' real names?">
+No. Leaderboards show a made-up name the learner picks from our suggestions, and an
+avatar.
+</Accordion>
+
+<Accordion title="Does a quiz score count before it is marked?">
+No. A quiz with a recording waiting for a teacher counts for a score checkpoint only
+once its marks are in. The learner is told we'll count the score as soon as the result
+is out.
+</Accordion>
+
+<Accordion title="We turned the academy switch off by mistake. What did learners lose?">
+Nothing. While it is off nothing is awarded and streaks are paused. Switch it back on
+and everything returns where it was.
+</Accordion>
+
+<Accordion title="Can I sell coins or shop items?">
+No. Coins come only from learning, badges and staff. The shop holds avatars, outfits and
+mascot items, never anything paid.
+</Accordion>
+
+</Accordions>
+
+## Related pages
+
+<Cards>
+  <Card title="Drip scheduling" description="Conditions that lock an item and can count as checkpoints." href="/docs/knowledgebase/enrollment-access/drip-scheduling" />
+  <Card title="Quiz settings" description="Show if each answer is right after each question, for young learners." href="/docs/knowledgebase/assessments/quiz-settings" />
+  <Card title="Learning streaks" description="The academy's daily streak, used outside game mode." href="/docs/knowledgebase/progress-grading/learning-streaks" />
+  <Card title="Leaderboards" description="Ranking learners by what they score." href="/docs/knowledgebase/assessments/leaderboards" />
+</Cards>

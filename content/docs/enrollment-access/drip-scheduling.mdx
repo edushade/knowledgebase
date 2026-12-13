@@ -67,16 +67,24 @@ everyone else, and it leaves a record of who was given extra time.
 
 ## Opening content by attendance
 
-An item can also wait for the learner's attendance: a quiz that opens at 75% attendance,
-a recording for those who came to the class, a viva for learners who attended the
-revision class. Open the item (from the **Drip Schedule** tab, or the item's **⋯** menu)
-and click **Add an attendance condition** under **Attendance condition**. The learner
-needs either:
+An item can also wait for something the learner has done: a quiz that opens at 75%
+attendance, a recording for those who came to the class, a unit that opens once the one
+before is finished. Open the item (from the **Drip Schedule** tab, or the item's **⋯**
+menu) and click **Add a condition** under **Conditions**. Under **The learner needs**,
+choose one of:
 
 | Condition | What it checks |
 |---|---|
 | **An attendance percentage** | At least the percentage you set, counted by **The batch's attendance rate** (every class that counts) or by one of the course's [attendance marks](/docs/knowledgebase/progress-grading/attendance-marks) items. |
 | **To have attended a class** | On a batch, one of its classes. On a course or learning path, a live lesson: each learner needs that lesson's class in their own batch. **Late counts as attended** is on unless you turn it off; **Watching the recording counts as attended** is off unless you turn it on. A make-up class held instead counts. |
+| **A number of live classes attended** | At least that many live classes (1 to 200), counted from the learner's own batch. Cancelled classes don't count. The same two switches decide whether late and watching the recording count. |
+| **A score on a quiz** | A best score of at least the percentage you set on a quiz in this curriculum. A score still waiting to be marked counts only once it is marked. |
+| **To finish a unit** | Every published step in the unit you choose is finished. |
+
+**Locks this item** is on for a new condition: learners can't open the item until they
+meet it. On a course in [game mode](/docs/knowledgebase/courses/game-mode), a condition
+can also be switched to **Counts as a checkpoint**, with a **Checkpoint name** learners
+see. A condition can be a checkpoint only, without locking anything.
 
 The condition comes on top of the schedule: the item opens when its date (or
 prerequisite) has passed **and** the condition is met. It works for lessons (videos
@@ -103,6 +111,8 @@ not appear at all.
 So: drip says "not yet". Eligibility says nothing.
 
 In the curriculum list, content held by attendance reads **Opens with your attendance**.
+Content held by a score, a number of classes or a unit says what opens it, for example
+"Score 80% on Unit 1 quiz".
 Opened, it says where the learner stands and what opens it, for example
 "Your attendance is 62%. We open this at 75%. Talk to your batch's staff if you think
 your attendance is wrong.", or which class they need to attend.
