@@ -55,6 +55,17 @@ decision the screen asks you to confirm, because there is no way back to what wa
 
 <Step>
 
+### Choose its language
+
+**Certificate language** — English, বাংলা or العربية — decides how the details filled in
+for each learner are written: the date, the percentage, and the percentage in words. On
+an Arabic certificate they are written in Arabic numerals. Your own wording prints exactly
+as you typed it, in any language.
+
+</Step>
+
+<Step>
+
 ### Check it with a sample
 
 **Download a sample** renders the design with example data, so you see the real thing
@@ -74,11 +85,52 @@ before a learner does. It can take a moment to be ready.
 A programme that names no design uses its type's default. That is what lets forty
 courses share one design and one of them print its own.
 
+<Callout type="warn">
+**Finish the design before you assign it.** The moment you save a design on a
+programme, every learner who has already met the requirements is issued their
+certificate on it. Download a sample first, and assign the design once the sample is
+right.
+</Callout>
+
+## Copying a template
+
+To start a new design from one you already have, find the template in
+<Path>Settings > Certificate Templates</Path> and click **Duplicate** — the copy icon at
+the end of its row. A new template opens as "Copy of …", with the same drawing, wording,
+type and language. Nothing is saved until you click **Create template**, and the copy is
+not the default design for its type until you switch that on.
+
+Use it to make a variant — a different colour for a short course, a second language —
+without touching the design learners are already being issued on.
+
+## Bringing in a ready-made design
+
+A finished layout can be saved as a **design file** and loaded into any template, so a
+certificate does not have to be laid out by hand a second time.
+
+- **Export design** saves the layout of the template you have open: every block, where it
+  sits, its wording, colours and type sizes.
+- **Import design** loads a design file into the template you have open. Choose a
+  certificate type first. If the template already has a design, the screen asks before it
+  replaces it.
+
+A design file carries **no pictures and no font files** — the page artwork, a seal, a
+signature and any font you uploaded stay with the template they came from. After an
+import, a list under the preview shows exactly what is still to add and where in the
+builder to add it, for example "Page artwork — Document → Style → Page artwork" or a font
+under **Typefaces**. Each line disappears as you add its file. A picture this certificate
+does not need can simply be deleted from the design.
+
+If the file is not a certificate design, or it is damaged, nothing is changed and the
+screen says why.
+
 ## Before you change a live design
 
 - **Certificates already issued keep the design they were issued on.** Changing a
   template does not rewrite documents already in learners' hands — which is right, and
-  also means a mistake you fix today does not fix yesterday's.
+  also means a mistake you fix today does not fix yesterday's. To move one learner's
+  certificate onto the design their programme uses now, see
+  [Giving a certificate the current design](/docs/knowledgebase/certificates/issuing-certificates#giving-a-certificate-the-current-design).
 - **Always download a sample** after a change. A field that overflows, or artwork that
   covers the name, is obvious on a sample and invisible in the editor.
 - **Reset to the default design** puts the document back to what a new design starts
@@ -109,9 +161,18 @@ design says what to print when a field is empty rather than leaving a gap. See
 Yes — name a design on that programme's settings. It overrides the type's default.
 </Accordion>
 
+<Accordion title="Can several courses share one design?">
+Yes. Put the programme's name on the design as a detail filled in per learner rather than
+typing it, and set **Name on the certificate** (and, if you need it, **Second line**) on
+each course's settings. One short-course design then prints each course's own name.
+The default design prints **Name on the certificate** too, and the programme's own name
+where you have not set one.
+</Accordion>
+
 <Accordion title="Can I use a different design per batch?">
-Designs are chosen on the programme. For a batch that genuinely needs its own, give it
-its own certificate type and template.
+Designs are chosen on the programme. A batch can print its own name — set **Batch name on
+the certificate** on the batch. For a batch that genuinely needs a different design, give
+it its own certificate type and template.
 </Accordion>
 
 <Accordion title="The sample will not download.">

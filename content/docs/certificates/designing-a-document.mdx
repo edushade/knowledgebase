@@ -29,8 +29,10 @@ Each field can be formatted:
 
 | Setting | What it does |
 |---|---|
-| **As** | How to render the value — as typed, a percentage, an ordinal, a date. |
+| **As** | How to render the value — as typed, a percentage, an ordinal, a date. A date can also be written as 2026/12/31. |
 | **Decimals** | How many decimal places a number shows. |
+| **Rounding** | Shown once Decimals is set. Which way a number is cut to those places: to the nearest, down or up. With 0 decimals, 94.97 prints 95 to the nearest and 94 down. Choose **Down** beside a grade: it never shows more than the learner scored, so the figure always agrees with the grade. Words written out follow the printed figure. |
+| **In words** | Writes the figure out in words, in English or Arabic, decimals included — "ninety-four point nine seven percent". In another language the digits stay. |
 | **Prefix** / **Suffix** | Text before or after — "Grade: ", "%". |
 | **Zero-pad to** | Pads a number to a width, so 7 prints as 007. |
 | **Capitalised** / **lowercase** | Case. |
@@ -41,6 +43,30 @@ Each field can be formatted:
 code, leaves a gap in the document — and a gap on a certificate looks like a mistake.
 A dash or a blank you chose is better than one you did not.
 </Callout>
+
+## What a certificate can fill in
+
+Besides the learner's name, the programme, the date and the certificate number, a
+certificate can print:
+
+| Detail | What it prints |
+|---|---|
+| **Programme name on certificate** | The programme's name as set in its certificate settings, else its title. |
+| **Second line on certificate** | The line set under that name, such as a level. Empty when none is set. |
+| **Batch name on certificate** | The batch's name as set on the batch, else its title. Empty outside a batch. |
+| **Final result (%)** | The learner's overall percentage — the same figure as their marksheet, to two decimals. |
+| **Grade** | The band that percentage falls in, worded as the marksheet words it, "Excellent" or "A". |
+| **Gender** | Male, female, or empty when the learner has not said. Use it to word a sentence. |
+
+The percentage and the grade stay empty until every term's result is released, so a
+certificate never states a result the marksheet is still holding back.
+
+### Wording a sentence for a man or a woman
+
+Languages such as Arabic word a sentence differently for a woman. Write the sentence
+twice and give each a rule: the feminine one **Show only when** the learner's gender
+*equals* female, the other **Show only when** it *does not equal* female. A learner who
+has not given a gender then gets the general wording — never a blank.
 
 ## Rules: when something prints
 
@@ -90,6 +116,8 @@ it behaves across pages:
   programme with no batch.
 - **Put artwork behind, not in front.** Decoration layered over a field is a certificate
   with a name you cannot read.
+- **Keep Arabic text at zero letter spacing.** Spaced Arabic downloads as separate,
+  unjoined letters. The builder warns you when a line would.
 - **Undo exists**, and so does **Reset to the default design** — which discards
   everything you have drawn, and says so first.
 
