@@ -28,6 +28,18 @@ are.
 If you set no weights at all, the programme falls back to a plain average — every item
 counting the same.
 
+### A weight does not have to be a whole number
+
+Weights take decimals, to six places. Three subjects sharing a semester's 50% can be
+16.67, 16.67 and 16.66, or 16.666667 each if you would rather the shares were truly
+equal. **Distribute equally** uses the exact share rather than rounding it to a
+hundredth, so the parts still come to exactly 100%.
+
+The difference is small and it is not cosmetic. Where a programme allows a grace at the
+pass line, a share rounded to a hundredth can move a result by a hundredth of a point,
+and a learner sitting on the line falls the wrong side of it for a reason nobody could
+explain to them.
+
 ### A programme with terms
 
 **The 100% is for the whole programme, not for each term.** Every term's weights together
@@ -78,12 +90,18 @@ and the rest settle again.
 
 ## Setting the progression rule from here
 
-Beside each semester on this page there is a **Progression** control — how many of that
-semester's subjects a learner must pass before continuing to the next one.
+Beside each semester on this page there is a **Progression** control — what a learner
+must pass in that semester before continuing to the next one. Choose one of two:
+
+- **Pass a number of subjects** — how many of the semester's subjects they must pass.
+  The rule counts the same subjects you are weighting: those marked **Full**, not the
+  bonus ones. Once set, the control reads **Pass 4 to continue**.
+- **Pass the semester's result** — the semester's overall result must be a pass,
+  including any pass-line grace and any result decision for that semester. There is no
+  number to set, and the control reads **Pass the semester to continue**.
 
 It lives here because this is where you are already deciding what the semester is made
-of, and because the rule counts the same subjects you are weighting: those marked
-**Full**, not the bonus ones. Once set, the control reads **Pass 4 to continue**.
+of.
 
 See [Progression](/docs/knowledgebase/enrollment-access/progression).
 
@@ -95,6 +113,10 @@ the list too, with a link to their primary, but:
 
 - Their weight may be **at most** their primary's. The editor refuses more.
 - Their weight is **not** part of the programme's 100% total.
+
+Where an alternative counts at a share of its marks, its row says so, for example
+**Alternative of Final Exam · counts at 90%**. A learner who scores 80% on it gets 72% in
+the slot.
 
 See [Alternative assessments](/docs/knowledgebase/assessments/alternative-assessments).
 
@@ -126,6 +148,17 @@ This is where weights and the rest of the setup meet, and it is worth being clea
 - With it on, an unmarked assessment counts as a real zero.
 
 The weights are the same either way. What changes is the denominator.
+
+**Every kind of assessment follows that one rule** — a quiz, an assignment, a viva, an
+attendance item. A viva nobody had marked used to be left out of the result whichever way
+the setting was set, which could show a learner as passing on the strength of only the
+subjects they had sat.
+
+**A half-marked exam is an unmarked exam.** Where a quiz has written answers still waiting
+for a teacher, the part the system marked on its own does not count by itself: the
+assessment stays unmarked until the marking is finished, and then its whole score counts
+at once. Otherwise a learner appears to have scored badly on an exam that had simply not
+been marked yet.
 
 ## After you change weights
 

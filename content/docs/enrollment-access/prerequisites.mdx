@@ -25,6 +25,31 @@ To make content wait for attendance instead (a percentage, or one class attended
 attendance condition to the item. See
 [Opening content by attendance](/docs/knowledgebase/enrollment-access/drip-scheduling#opening-content-by-attendance).
 
+## Waiting for a whole module
+
+The prerequisite can be a whole **section** (a module), not only one lesson or quiz. The
+item then opens only when **every published item in that section** is completed.
+
+For example, to make **Module 2 open after Module 1 is complete**:
+
+1. In the curriculum, select every item in Module 2 — bulk selection sets them all at
+   once.
+2. Choose **Completion Based**.
+3. Pick **Module 1** as what must be finished first.
+
+A few rules the picker follows:
+
+- **The section must be in the same course as the item.**
+- **An empty section cannot be picked.** With nothing in it, there would be nothing to
+  complete.
+- **A section the item sits inside cannot be picked**, because it can only be complete
+  once the item itself is.
+- **A quiz in the section counts as completed once it is submitted**, even with a
+  failing score. If a quiz must be *passed* before the next module, also make that
+  quiz a prerequisite, with a completion rule that asks for a pass.
+
+The learner sees the waiting items locked, with **Complete in order** as the reason.
+
 ## "Finished" means whatever you said it means
 
 A prerequisite is satisfied when the item it points at counts as **complete** — and what
@@ -81,6 +106,12 @@ video whose duration is set longer than the real video, for instance.
 Either give them another attempt, or set a makeup assessment that satisfies the same
 slot. See [Attempts and retakes](/docs/knowledgebase/assessments/attempts-and-retakes)
 and [Alternative assessments](/docs/knowledgebase/assessments/alternative-assessments).
+</Accordion>
+
+<Accordion title="Module 2 is still locked, but the learner finished Module 1.">
+Every published item in Module 1 must be completed, not most of them. Open the learner's
+**Progress** tab and look for the one item left unticked — often a lesson nested inside
+another, or a file they opened but did not finish.
 </Accordion>
 
 <Accordion title="Can one item depend on several others?">

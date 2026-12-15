@@ -14,7 +14,8 @@ for unlock order, and for the result.
 
 ## Making a group
 
-Open the course builder and click **Alternative Groups**, at the top right.
+Open the course, batch or learning-path builder and click **Alternative Groups**, at
+the top right. The **Alternative Assessment Groups** dialog opens.
 
 <Steps>
 
@@ -43,6 +44,16 @@ Make the main assessment the primary, not the makeup.
 
 <Step>
 
+### Set what each alternative counts for (optional)
+
+Each member that is not the primary has a **Counts at [ ] %** box: *"Marks earned on
+this alternative count at this share — e.g. 90% for a late exam."* Leave it blank and the
+alternative counts in full (100%). See [Counting an alternative at a share](#counting-an-alternative-at-a-share).
+
+</Step>
+
+<Step>
+
 ### Save
 
 The group appears in the list of existing groups, and the assessments now behave as one
@@ -59,8 +70,8 @@ slot.
 **Unlock order.** Anything waiting on the exam is satisfied by the makeup too. See
 [Prerequisites](/docs/knowledgebase/enrollment-access/prerequisites).
 
-**The result.** The slot's score is whatever the learner actually sat. The group is
-counted exactly once.
+**The result.** The slot's score is whatever the learner actually sat — at the
+alternative's share, if you set one. The group is counted exactly once.
 
 **Weights.** The slot's weight sits on the primary. The other members appear in the
 weights editor with a link back to their primary, and:
@@ -71,6 +82,25 @@ weights editor with a link back to their primary, and:
 See [Weighted grading](/docs/knowledgebase/progress-grading/weighted-grading).
 
 **The transcript.** The row printed is the member the learner took.
+
+## Counting an alternative at a share
+
+Sometimes an alternative should not be worth as much as the original. A learner who
+sits the exam late, for example, may be capped at 90% of what they score. Set that with
+**Counts at** on the alternative.
+
+| Learner sits | Scores | Counts at | What counts in the slot |
+|---|---|---|---|
+| The main exam | 80% | — | 80% |
+| The late exam | 80% | 90% | 72% |
+
+- **The primary always counts in full.** Only the other members have the box.
+- **Blank means 100%.** The share must be above 0% and no more than 100%.
+- **It applies everywhere the slot is counted:** the programme result, combined
+  assessments, semester results, certificates and the marksheet.
+
+On the [weights page](/docs/knowledgebase/progress-grading/weighted-grading), the
+alternative's row says so, for example **Alternative of Final Exam · counts at 90%**.
 
 ## What happens to a learner who sits both
 
@@ -95,7 +125,15 @@ so you cannot put one assessment in two places.
 </Accordion>
 
 <Accordion title="Can a group span a course and its learning path?">
-No. A group lives in one course or batch, because it feeds that programme's grading.
+No. A group lives in one programme — one course, batch or learning path — because it
+feeds that programme's grading.
+</Accordion>
+
+<Accordion title="A learner's late exam shows a lower mark than they scored.">
+The alternative has a **Counts at** share. A learner who scores 80% on an alternative
+that counts at 90% gets 72% in the slot. Open **Alternative Groups** to check or change
+the share. If you change it, run **Calculate All Grades** so every learner's result uses
+the new share.
 </Accordion>
 
 <Accordion title="Which member does the transcript show?">
