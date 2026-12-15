@@ -47,12 +47,17 @@ itself and withhold what the course publishes — see
 [Cohorts and batches](/docs/knowledgebase/courses/cohorts). It can only ever withhold:
 off here is off everywhere.
 
+Under **Certificate assignment**:
+
+| Setting | What it does |
+|---|---|
 | **Certificate Code** | A short code for the course, used in certificate numbers. Leave it empty and the course's slug is used instead. See [Certificate numbers](/docs/knowledgebase/certificates/issuing-certificates). |
 | **Completion certificate type** | Which certificate this course grants when a learner finishes. The pass rules live on the type, not here. |
 | **Enrollment certificate type (instant)** | A certificate granted the moment someone enrols — useful for a proof-of-admission document. |
 | **Enrollment design** | Which design that enrolment certificate is printed on. **Use default design** falls back to your academy's default. |
 | **Name on the certificate** | What the certificate calls this course, when that is not its title — the title in the certificate's own language, say, or a form of words you keep for certificates. Leave it empty and the course title is printed. |
 | **Second line (optional)** | A line printed under the name, such as "Level 1". It appears only on a design that has a place for it. |
+| **Batch named on the certificate** | Which batch the certificate names for a learner who was moved to another batch: **The learner's current batch** (the default) or **The batch the learner first joined**. Only the batch's name changes — the dates and results stay their current batch's. Shown once a certificate type is chosen. |
 
 Certificate types are made once and reused across courses — see
 [Certificate types](/docs/knowledgebase/certificates/certificate-types).
@@ -146,6 +151,13 @@ bought — you can still enrol people into it yourself. See
 good for "this intake is full". **Archived** takes it out of the catalogue altogether —
 good for "we do not teach this any more". In both cases the people already enrolled keep
 their access.
+</Accordion>
+
+<Accordion title="A learner was moved to another batch. Which batch does their certificate name?">
+Their current batch, by default. To name the batch they first joined instead, set
+**Batch named on the certificate** to **The batch the learner first joined**. The dates
+and results on the certificate still come from their current batch. See
+[Transfers](/docs/knowledgebase/enrollment-access/transfers).
 </Accordion>
 
 <Accordion title="I turned on Enable Certificate but nobody is getting one.">

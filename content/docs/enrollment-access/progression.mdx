@@ -1,6 +1,6 @@
 ---
 title: "Progression"
-description: "Deciding who moves up to the next semester and who repeats — the rule that counts subjects, the roster that shows where everyone stands, and the decisions that override it."
+description: "Deciding who moves up to the next semester and who repeats — the rule that counts subjects or reads the semester's result, the roster that shows where everyone stands, and the decisions that override it."
 ---
 
 At the end of a semester, somebody has to decide who goes on. Progression is that
@@ -20,24 +20,35 @@ offered and then apologised for. Add
 
 <WhoCan roles="Admin" />
 
-## The rule counts subjects, not a percentage
+## Two ways to set the rule
 
-A semester's progression rule says **how many of that semester's subjects a learner must
-pass** to go on to the next one.
+A semester's progression rule says what a learner must pass in that semester before they
+go on to the next one. You choose one of two ways:
 
-That is deliberate, and it is not the same as a pass mark. A learner can clear the
-overall pass mark while failing most of their subjects — strong in two, absent in four.
-Counting subjects is what catches that.
+| Choice | What a learner must do |
+|---|---|
+| **Pass a number of subjects** | Pass a set number of the semester's subjects — for example 4 of 6. |
+| **Pass the semester's result** | Get a passing result for the semester as a whole. |
 
 Set it on the [weights page](/docs/knowledgebase/progress-grading/weighted-grading),
 beside the semester whose subjects you are weighting, because that is where you are
-already deciding what the semester is made of. The control reads **Progression** until
-you set a number, and **Pass 4 to continue** once you have.
+already deciding what the semester is made of. Click the semester's **Progression**
+button to open the rule.
 
 | Field | What it does |
 |---|---|
-| **Subjects that must be passed** | The number, shown against how many the semester holds — "4 of 6 in this semester". |
+| **Pass a number of subjects** / **Pass the semester's result** | Which of the two rules applies. |
+| **Subjects that must be passed** | The number, shown against how many the semester holds — "4 of 6 in this semester". Shown only for **Pass a number of subjects**. |
 | **Rule in effect** | Switch it off to suspend the rule for this intake without losing the number. |
+
+Once saved, the button reads **Pass 4 to continue** for a number of subjects, or **Pass
+the semester to continue** for the semester's result.
+
+### Pass a number of subjects
+
+This counts subjects, and it is not the same as a pass mark. A learner can clear the
+overall pass mark while failing most of their subjects — strong in two, absent in four.
+Counting subjects is what catches that.
 
 Two rules the screen enforces for you:
 
@@ -53,6 +64,48 @@ rather than producing a semester nobody leaves.
 Leave it empty, or set 0, and everyone continues.
 </Callout>
 
+### Pass the semester's result
+
+Here the learner must have a passing result for the semester as a whole. It is the same
+semester result you see on their grades, so it includes any
+[pass-line grace](/docs/knowledgebase/progress-grading/result-decisions) and any
+[result decision](/docs/knowledgebase/progress-grading/setting-a-result) staff made for
+that semester. The **Subjects that must be passed** box is hidden, because no number of
+subjects is asked for.
+
+Use it when the semester's overall result is what decides — for example, a diploma taught
+in two semesters where a learner must pass Semester 1 overall before starting Semester 2.
+
+<Callout type="warn">
+**A semester with no marks yet is not passed.** Until its result exists, nobody moves on
+under this rule. Mark the semester first, then look at the roster.
+</Callout>
+
+Where you see it:
+
+- **On a learner's grades.** Open the learner on **Learner Grades**; beside the semester
+  it reads **Semester result: passed (62.50%)**, **not passed (44.10%)**, or **no result
+  yet**.
+- **On the roster.** The **Subjects passed** column adds **semester passed (62.50%)**
+  for learners whose semester result is a pass.
+
+### Buying the next semester
+
+Where semesters are sold one at a time, the rule also guards the sale. A learner who has
+not met the previous semester's rule cannot buy the next semester until they do — or
+until somebody admits them with a decision. The first semester has nothing before it, so
+anyone can buy it. See
+[How to sell a programme one semester at a time](/docs/knowledgebase/how-to/sell-by-semester).
+
+### What the learner is told
+
+Once a semester's result is settled, the learner's own programme page says what to do
+about it, under **What happens next**: a learner who cleared the semester is offered the
+next one by name, with its dates and a link to its admissions; a learner the rule holds
+back is shown the subjects still to pass and a prepared message asking you to move them
+to another batch. Neither appears while the term is still being marked. See
+[My Course](/docs/knowledgebase/learner/my-courses#what-happens-next).
+
 ## The roster
 
 The **Progression** tab lists everyone in a semester with the working behind each
@@ -63,7 +116,7 @@ roster is worked out per programme.
 |---|---|
 | **Learner** | Who. |
 | **Standing** | Which of the six buckets below they are in. |
-| **Subjects passed** | How many counted subjects they have passed. |
+| **Subjects passed** | How many counted subjects they have passed. Under **Pass the semester's result** it adds **semester passed (x%)** when the semester's result is a pass. |
 | **Still to pass** | How many are left — failed and never-sat alike. |
 | **Programme** | Whether the whole programme is still within reach. |
 | **Next semester** | Whether they already hold it. |
@@ -188,6 +241,13 @@ to give. What matters there is the **Programme** column and the
 Progression works at the semester level. To let someone re-sit one subject, give them
 another attempt at its assessments instead — see
 [Attempts and retakes](/docs/knowledgebase/assessments/attempts-and-retakes).
+</Accordion>
+
+<Accordion title="A learner passed most subjects but is held. Why?">
+Check which rule the semester uses. Under **Pass the semester's result**, the semester's
+overall result must be a pass — a learner who passed four subjects but has a failing
+semester result is held. Their grades show **Semester result: not passed** with the
+figure. A semester not yet marked counts as not passed too.
 </Accordion>
 
 <Accordion title="We suspended the rule for this intake. What happens to the roster?">

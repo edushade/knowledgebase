@@ -1,12 +1,13 @@
 ---
 title: "Changing a Learner's Result"
-description: "Set a different result figure, decide pass or fail, or both, for one learner — and what follows that decision."
+description: "Set a different result figure, decide pass or fail, or both, for one learner — or pass or fail for many at once — and what follows that decision."
 ---
 
 Sometimes the result the marks produce is not the result your academy wants to stand
 behind. A learner lands on 49.3 against a 50 pass mark. An appeal is upheld. An
 examination board decides a case on its own evidence. **Change result** records that
-decision against one learner, and everything downstream follows it.
+decision against one learner — or a pass or fail against many at once — and everything
+downstream follows it.
 
 Their marks are not touched. Every quiz, every assignment, every subject and every
 semester keeps the score it had.
@@ -87,8 +88,11 @@ issued on it until it is released.
   learner actually scored, so it may not add up to a figure you set.
 - **The calculation keeps running.** **Calculate All Grades** goes on refreshing the
   calculated figure; your decision stands until you withdraw it.
-- **Moving on to the next term** still counts the subjects the learner passed. A term's
-  figure does not change that count; choosing **Pass** or **Fail** on the term does.
+- **Moving on to the next term**, under a rule that counts subjects, still counts the
+  subjects the learner passed. A term's figure does not change that count; choosing
+  **Pass** or **Fail** on the term does. Under a rule that reads the semester's result, the
+  term's result in force — including your decision — is what counts. See
+  [Progression](/docs/knowledgebase/enrollment-access/progression).
 
 ## A term's result
 
@@ -112,6 +116,54 @@ certificates — see
 [Issuing certificates](/docs/knowledgebase/certificates/issuing-certificates).
 </Callout>
 
+## Many learners at once
+
+When the same pass or fail applies to a group — a board confirms a list, a batch was
+entered wrongly — you can set it for many learners in one go.
+
+<Steps>
+<Step>
+
+### Tick the learners
+
+Open **Learner Grades**. On a course, pick the batch first. Tick the learners the
+decision applies to. Two actions appear above the list: **Set result** and **Clear
+decision**.
+
+</Step>
+<Step>
+
+### Set the result
+
+Press **Set result**, then choose **Pass** or **Fail** and write a **Reason**. The reason
+is required and kept on each learner's record.
+
+If you may also change grades, you can add a **Note to the learners (optional)** and
+tick **Show this note to the learners with their result**. The note replaces any note
+these learners already have.
+
+</Step>
+<Step>
+
+### Confirm
+
+Press **Continue**. A confirmation asks once more, for example *"Set the result to Pass
+for 12 learners?"* — then press **Set result for 12 learners**.
+
+</Step>
+</Steps>
+
+**Clear decision** works the same way: tick the learners, write a reason, confirm. Each
+learner's result then follows their marks and the programme's own rule again. Learners
+with no decision are left as they are.
+
+A summary tells you how it went. If some learners could not be changed, it names them
+and why, and **they stay ticked**, so you can check them and try again.
+
+Each learner is saved exactly as if you had decided them one at a time: the same
+history, the same recalculation, the same certificate check. A certificate already
+issued stays issued.
+
 ## History
 
 Every save and every withdrawal is listed under **History** in the box: what changed,
@@ -130,14 +182,24 @@ The **Result** column says what is in force:
 
 ## Who can change a result
 
-- **The result figure and the note** — anyone whose role may update grades on the
-  programme, the same permission as editing a mark.
-- **Pass or fail** — only roles allowed to decide results. To begin with that is the
-  admin role; give the permission to others in roles and permissions.
+- **The result figure and the note** — anyone whose role has **Update Grading**, the
+  same permission as editing a mark.
+- **Pass or fail** — only roles with **Decide Results**. To begin with that is the admin
+  role; give the permission to others in roles and permissions.
 
-The box shows everyone what is in force and lets each person change only their part.
+The same two permissions apply to **Set result** and **Clear decision** for many
+learners at once. The box shows everyone what is in force and lets each person change
+only their part.
+
 Like the rest of grading, both can be limited to the programmes a person is assigned to.
 See [People and roles](/docs/knowledgebase/account-people/people-and-roles).
+
+### Teachers of one batch
+
+A teacher can be put on one batch without being on the whole course. Give them a role
+with **View Grading** and **Decide Results**, limited to assigned programmes, and they
+can open the course's **Learner Grades** for their batch, see the grades, and set or
+clear results for that batch's learners. They cannot see or change any other batch.
 
 ## What the learner sees
 
@@ -175,9 +237,11 @@ Fail always wins over the grade band.
 </Accordion>
 
 <Accordion title="Can I change results for a whole batch at once?">
-No. It is a decision about one learner, taken one at a time, deliberately. For a change
-that should apply to everybody — a different pass mark, different weights, a grace up to
-the pass mark — change the programme's grading settings instead. See
+You can set **Pass** or **Fail** for many learners at once: tick them on Learner Grades
+and press **Set result** — see [Many learners at once](#many-learners-at-once). A result
+figure is still set one learner at a time. For a change that should apply to everybody
+— a different pass mark, different weights, a grace up to the pass mark — change the
+programme's grading settings instead. See
 [Result decisions and grace](/docs/knowledgebase/progress-grading/result-decisions).
 </Accordion>
 
