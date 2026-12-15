@@ -13,8 +13,13 @@ the grade, with one weight, and prints as one line on the marksheet.
 
 On the programme's **Grading** tab, open the weights editor and find **Combined
 assessments**. Click **Combine assessments**, give it a **Name**, and add each part
-with **Add a part**: choose the assessment and give its **Marks**. Where weights are
-set per term, choose the **Term** too.
+with **Add a part**. Choosing an assessment fills in its **Marks** with what it is out
+of: a quiz of five 1-mark questions fills in 5. Where weights are set per term, choose
+the **Term** too.
+
+Change the marks only to make a part count for more or less than its own total, say a
+paper marked out of 50 that should count as 40. The part then shows both figures, with
+a button to go back to its own total.
 
 The combined assessment then takes one weight in the list, like any other assessment.
 Its parts show **Counted in …** instead of a weight of their own, so nothing is counted
@@ -30,13 +35,20 @@ A part not marked yet is left out, unless the programme uses **Treat Ungraded It
 Zero**, when it counts as zero.
 
 An alternative assessment can be a part: whichever alternative the learner sat is
-used.
+used, at its **Counts at** share if it has one — a late exam that counts at 90% adds 72%
+for a score of 80%. See
+[Alternative assessments](/docs/knowledgebase/assessments/alternative-assessments#counting-an-alternative-at-a-share).
 
 ## On the marksheet
 
-The combined assessment prints as one line. Turn on **Print the parts** to name its
-parts beside it, for example "Midterm (Written 40 + Viva 60)". **Printed as (optional)**
-gives a part a shorter name for printing.
+The combined assessment prints as one line. **Print the parts** decides whether its parts
+and their marks are named in brackets beside it, so a midterm of a 40-mark written paper
+and a 60-mark viva prints as "Midterm (Written 40 + Viva 60)" with it on, and "Midterm" with
+it off. **Printed as (optional)** gives a part a shorter name for printing. Neither changes
+the result.
+
+**Prints as**, under the switch, shows the line exactly as it will print. With many parts
+the line gets long, so turn the switch off.
 
 ## Common questions
 
@@ -48,6 +60,11 @@ gives a part a shorter name for printing.
   <Accordion title="I changed a combined assessment. When do grades update?">
     The next time grades are calculated for the programme, or when a learner is next
     marked on any of its assessments.
+  </Accordion>
+  <Accordion title="I changed the marks of a quiz that is already a part.">
+    The part keeps the marks it was given, so it may now count for more or less than you
+    meant. The combined assessment says so in the weights editor: edit it, click
+    **Use** beside that part's total, and save.
   </Accordion>
   <Accordion title="Does this work without weights?">
     No. Combined assessments apply when the programme uses weights. Without them, each
