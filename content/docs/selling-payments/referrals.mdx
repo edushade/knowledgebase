@@ -21,7 +21,7 @@ soon as you change it.
 
 | Setting | What it does |
 |---|---|
-| **Referrals** | The main switch. Off, links and codes do nothing and the checkout asks no one who invited them. |
+| **Referrals** | The main switch. Off, links and codes do nothing and the checkout asks no one who invited them. People who already have a link keep **Invite friends**, to see what they earned and were paid, with the note *"We've stopped taking new invites. What you've already earned is below."* |
 | **Learners can invite people** | Every learner gets a link and a code under **Invite friends** in their dashboard. Partners you add get one either way. |
 | **Commission (%)** | Your academy's rate: the share of what each referred learner pays. 10% until you change it. |
 | **Hold before it's ready to pay (days)** | How long we wait after each payment in case of a refund. 30 until you change it; 0 makes it ready at once. |
@@ -89,10 +89,11 @@ Someone counts as referred by an affiliate when they:
   [Checkout](/docs/knowledgebase/selling-payments/checkout).
 
 A visitor who opens a link sees a small note at the bottom of the page: *"Ayesha invited
-you."* Only the affiliate's first name is shown. Where the visitor has allowed it, we
-remember the link on their device for the days in **Remember a link for**, and it counts
-when they join. Where they have not, the note also gives the code to type: *"Use code
-AYESHA4821 when you join."*
+you."* A learner is shown by their first name only. A partner is shown by the name you
+gave them, in full, so a school reads *"Bright Future School invited you."* Where the
+visitor has allowed it, we remember the link on their device for the days in **Remember
+a link for**, and it counts when they join. Where they have not, the note also gives the
+code to type: *"Use code AYESHA4821 when you buy."*
 
 The rules:
 
@@ -169,7 +170,8 @@ A refund takes the commission back:
   the difference comes off as a line of its own, marked **Refund**.
 - **Refunded after you paid it.** The amount comes off the affiliate's next payout in that
   currency. If they earn nothing more, their **Ready to pay** balance shows as negative,
-  and you settle it with them yourself.
+  and you settle it with them yourself. The affiliate reads it as *"To come off your next
+  payment"*, never as money ready to be paid to them.
 
 ## Reversing or approving a line yourself
 
@@ -177,10 +179,14 @@ A refund takes the commission back:
 **State**, **Currency** and **Date**, or open it from an affiliate's page with
 **Their commission lines**.
 
+The menu at the end of a row has:
+
 - **Approve now** makes a line that is on hold ready to pay without waiting for the hold.
 - **Reverse** stops a line on hold or ready to pay from being paid, for example when the
   buyer is the affiliate's own second account. A **Reason** is required, and the affiliate
-  is told it came off their earnings. This cannot be undone.
+  is told it came off their earnings. This cannot be undone. A refund's own line (marked
+  **Refund**, a minus amount) cannot be reversed: that would leave the affiliate commission
+  on a sale you refunded.
 
 **Export CSV** downloads the list with your current filters.
 
@@ -225,6 +231,10 @@ credit back with **Adjust** in the learner's **Credit** panel instead. See
 | **Balance** | Per currency: ready to pay, on hold and paid, with **Record payout**. |
 | **People referred** | Everyone who counts as theirs, how and when they joined, and whether they have bought. |
 | **Statement** | Their commission and payouts for a **Period**, with **Print** and **Export CSV**. |
+
+Under the affiliate's name, your team sees the full name and email of their account, with a
+link to it, so two affiliates of the same first name are easy to tell apart. The list of
+affiliates shows the same. Visitors only ever see the name shown to visitors.
 
 **Edit** changes their **Name shown to visitors**, their **Code** and their
 **Commission (%)**. Leave the commission empty to use the academy's rate.
