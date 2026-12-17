@@ -4,8 +4,8 @@ description: "A practice quiz for each module, with new questions every attempt,
 ---
 
 Practice gives learners a quiz they can take again and again to check what they know,
-without it touching their results. Each module of a course can have one practice. Every
-attempt picks new questions at random from the module's question bank.
+without it touching their results. Each module of a course, or of a batch, can have one
+practice. Every attempt picks new questions at random from the module's question bank.
 
 <WhoCan roles="Admin, Instructor" />
 
@@ -57,7 +57,8 @@ module, with a category named "Practice". Add your practice questions to that ca
   [Drip scheduling](/docs/knowledgebase/enrollment-access/drip-scheduling).
 - **After part of the course** — it opens once the learner's course progress bar reaches
   the percentage you set, for example 70%. Until then the learner sees "Opens at 70% of the
-  course" beside it, and how far along they are.
+  course" beside it, and how far along they are. In a batch, it is the learner's progress
+  in that batch.
 
 Practice has no pass mark, no proctoring, no password and no result hold. Learners always
 see their result and the right answers.
@@ -81,15 +82,22 @@ says passed or failed.
 
 ## Good to know
 
-- **One practice per module.** A practice belongs to its module and course. It is not
-  copied when you copy a course's content or export a course.
-- **Courses only.** Practice is set up on a course's own modules. A course run in batches
-  has no **Practice** panel.
+- **One practice per module.** A practice belongs to its module and course, or its
+  module and batch. It is not copied when you copy a course's or a batch's content, or
+  export a course.
+- **Courses run in batches.** Each batch has its own content, so each batch has its own
+  practice. Open the batch's content with **Build Curriculum** on its card; the
+  **Practice** panel there sets up practice for that batch alone.
+- **Practising counts as being active.** When a learner practises, their "last active"
+  date moves, as it does when they open a lesson. Practice attempts are not counted in
+  your account's usage figures.
 - **Switching practice off** with the course's switch hides every practice from learners
   at once. Their attempts and your settings are kept, and switching it back on restores
   them.
 - **You can change the questions at any time**, even after learners have practised. Each
   attempt keeps the questions it was given.
+- **Practice never holds learners back.** A practice is not a step learners must finish,
+  so the items after it open as if it weren't there.
 - **Lowering the attempts** below what a learner has used leaves them with none left.
   Nothing they did is deleted.
 
