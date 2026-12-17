@@ -41,6 +41,25 @@ approve it before it's confirmed."
 
 Opening a request lets you "review the invitee's preferred times or select a new time".
 
+### A message before they send
+
+Under **Request-Based Booking**, **Message before sending** is what a learner reads, and
+confirms, before their request reaches you. Use it to set expectations: that the times
+are a request, that you will pick one, and that you will tell them.
+
+Write `{slots}` where the times they picked should appear, for example:
+
+> You have requested the following time slot(s): \{slots\}. We will confirm one of these
+> times and let you know.
+
+When they click **Submit Booking Request**, the message opens with their times filled
+in. Nothing is sent until they click **Confirm**; **Go back** returns them to the form.
+In the app, the message shows on the last step, before they send the request.
+
+Write the message in each language your site offers; learners read it in the language
+they are browsing in. Leave it empty and requests are sent without asking. Instant
+bookings never show it.
+
 ### When it is worth the extra step
 
 - Meetings you may need to decline.
