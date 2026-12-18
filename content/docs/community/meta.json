@@ -5,6 +5,10 @@
   "pages": [
     "index",
     "programme-chat",
+    "community-feed",
+    "moderating-the-feed",
+    "profiles",
+    "following",
     "discussions",
     "support-requests",
     "reviews-and-ratings",
