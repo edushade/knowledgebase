@@ -1,0 +1,99 @@
+---
+title: "Ready answers and FAQ import"
+description: "The answers the assistant gives word for word: writing them, the starter set, and bringing in the FAQ you already have."
+---
+
+A ready answer is a question your academy is asked often, the ways people ask it, and
+the answer you want them to get. When a question clearly matches one, the assistant
+sends your answer exactly as you wrote it. When the match is weaker, your answer still
+guides what it writes.
+
+The more of your real questions have ready answers, the fewer conversations need a
+person, and the fewer answers are written for the occasion.
+
+<WhoCan roles="Admin" />
+
+## Writing a ready answer
+
+In <Path>Engage > Assistant</Path>, open **Ready answers** and add one.
+
+| Part | What to put there |
+|---|---|
+| **Ways people ask** | Several phrasings of the question, in each language you answer in: "How much is the course?", "fees?", "কোর্সের ফি কত?". Short and varied works best. |
+| **Keywords** | Words that on their own point to this answer, for example "refund". Optional. |
+| **Answer** | What to say, in English, Bangla and Arabic. An answer in at least one language is required. Write as your academy: "we", "our". |
+| **Who gets it** | **Everyone**, **visitors only** or **signed-in learners only** — so a visitor can be told how to enrol, and a learner where to find their fees. |
+| **Buttons** | Up to a few buttons under the answer: a link to one of your pages, another ready answer, or **Talk to a person**. |
+| **Hand over to a person** | On: after this answer, the conversation goes to your team. Use it for questions only a person can settle. |
+| **Priority** | Which answer wins when a question matches two. Higher first. The top four also appear as quick buttons when the chat opens. |
+| **On** | Off keeps the answer but stops using it. |
+
+## The starter answers
+
+Starter answers are about twenty-five questions every academy is asked — programmes,
+enrolling, paying, instalments, a payment that went wrong, refunds, certificates,
+signing up and signing in, resetting a password, how to reach you, talking to a
+person — written in English, Bangla and Arabic.
+
+They are general on purpose. Read each one and make it true for you: your refund
+policy, your payment methods, your contact page.
+
+- An answer you change becomes yours.
+- **Remove starter answers** deletes the ones you have not changed. The ones you
+  changed, and everything you wrote or imported, stay.
+- **Add starter answers** again brings back any you removed, and leaves the rest as
+  they are.
+
+## Importing your FAQ
+
+If your questions and answers already exist somewhere, bring them in rather than typing
+them again. Each question becomes a ready answer, with the question as its first way of
+asking.
+
+<Tabs items={["From a spreadsheet", "Paste", "From your website"]}>
+<Tab value="From a spreadsheet">
+Upload a **CSV** or **XLSX** file with three columns, in this order or named in a first
+row: **question**, **answer**, **language**. Only the first sheet of an XLSX file is read.
+
+| question | answer | language |
+|---|---|---|
+| How do I pay? | You can pay by bKash, Nagad, Rocket or card on the programme page. | en |
+| কিভাবে টাকা দেব? | প্রোগ্রামের পাতায় বিকাশ, নগদ, রকেট বা কার্ডে টাকা দিতে পারেন। | bn |
+
+Language is **en**, **bn** or **ar**. Leave it empty and it is read from the question:
+Bangla script is Bangla, Arabic script is Arabic, anything else English.
+</Tab>
+<Tab value="Paste">
+Copy the three columns from a spreadsheet and paste them. The same rules apply as for a
+file.
+</Tab>
+<Tab value="From your website">
+Imports the questions in the FAQ blocks of your published website pages, in each
+language the page has.
+</Tab>
+</Tabs>
+
+What to know about an import:
+
+- Up to **1,000 questions** at a time. Questions up to 300 characters, answers up to 4,000.
+- Importing the same question in the same language again **updates its answer** rather
+  than adding a second one, so you can correct the spreadsheet and import it again.
+- Rows that cannot be used are listed by row number with the reason — "Add an answer to
+  this question.", "This question is already on row 4." — and the rest are imported.
+- The result says how many were added, updated and skipped.
+
+## After importing
+
+An imported question has one way of asking — the one you wrote. Open the answers people
+use most and add two or three more phrasings, the way your learners would write them,
+including Bangla written in English letters if that is how they write.
+
+**Unanswered questions** shows what people asked that nothing matched. That is the best
+list of ready answers to write next.
+
+## Related pages
+
+<Cards>
+  <Card title="AI Assistant" description="Setting it up and every setting." href="/docs/knowledgebase/assistant" />
+  <Card title="Hand-over to your team" description="When a ready answer passes the conversation to a person." href="/docs/knowledgebase/assistant/hand-over" />
+</Cards>

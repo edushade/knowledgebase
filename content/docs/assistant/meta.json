@@ -1,0 +1,11 @@
+{
+  "title": "AI Assistant",
+  "icon": "Bot",
+  "defaultOpen": true,
+  "pages": [
+    "index",
+    "ready-answers",
+    "hand-over",
+    "privacy"
+  ]
+}
