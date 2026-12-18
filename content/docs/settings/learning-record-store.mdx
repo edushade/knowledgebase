@@ -1,0 +1,113 @@
+---
+title: "Learning Record Store"
+description: "Send a record of what your learners do to your own Learning Record Store (LRS), and what each setting decides."
+---
+
+A Learning Record Store (LRS) is a service that collects learning records from many
+places, such as Watershed, Learning Locker, Veracity or SCORM Cloud. If your
+organisation already has one, your academy can send it a record every time a learner
+enrols, opens a SCORM package, completes a lesson, passes or fails a quiz, or finishes a
+course. The records use xAPI, the format every LRS understands.
+
+<Path>Settings > Integrations > Learning Record Store</Path>
+
+<WhoCan roles="Admin" />
+
+<Callout type="info">
+This needs **Learning Record Store** turned on under
+<Path>Settings > Integrations > Content standards</Path>, and a plan that includes SCORM,
+xAPI and LTI course content. Until then you can fill in the details, but nothing is sent.
+</Callout>
+
+## Connect your LRS
+
+1. In your LRS, create a set of credentials for an outside app. It gives you an
+   address, a key and a secret.
+2. Open <Path>Settings > Integrations > Learning Record Store</Path>.
+3. Paste the address into **xAPI endpoint**. It usually ends in `/xapi/` or `/data/xAPI/`.
+   It must start with `https://`.
+4. Paste the **Key** and the **Secret**.
+5. Choose how learners appear and what to send (below).
+6. Turn on **Send records** and click **Save**.
+7. Click **Send a test statement**. Your LRS should show one record called
+   "Connection test", made by you.
+
+<Callout type="warn">
+**The secret is stored encrypted and never shown again.** Once saved, the box stays
+empty. Leave it empty to keep the saved secret, or type a new one to replace it.
+</Callout>
+
+## How learners appear
+
+| Choice | What your LRS sees |
+|---|---|
+| **Their learner ID** (recommended) | A number that identifies the learner on your academy, with their name. No email address leaves your academy. |
+| **Their email address** | Their email and name, so you can match them with records from other systems. |
+
+## What to send
+
+Tick the records you want. Everything is ticked at first.
+
+| Choice | Sent when |
+|---|---|
+| **Enrolments** | A learner is enrolled in a course, batch or learning path, by anyone. |
+| **SCORM packages and external tools opened** | A learner opens a SCORM package. |
+| **Lessons and activities completed** | A lesson, file, quiz, assignment or package is marked complete for the first time. |
+| **Quizzes and packages passed or failed, with the score** | A quiz is marked, or a package reports a new best score with a pass mark. |
+| **Scores without a pass mark** | A package or external tool reports a new best score and has no pass mark. |
+| **Courses completed** | A learner finishes a course, batch or learning path. |
+
+Each record names the course it happened in, so your LRS can group them.
+
+## Checking that records arrive
+
+The top of the section says how sending is going:
+
+- **Connected.** Nothing has been sent yet. Records go out as learners start working.
+- **Sending. Last sent …** Records are reaching your LRS, usually within a few minutes.
+- **Not sending since …** The last attempt failed. The line under it says why and what
+  to change: the address could not be reached, your LRS did not accept the key and
+  secret, or it refused the records.
+
+If your LRS is down or refuses the keys, we keep the records and try again, less often
+each time, for a day. Records that still cannot be sent after a day are dropped, and the
+section shows how many. Records that are waiting are shown too.
+
+## Pausing and removing
+
+- Turn off **Send records** to pause. New records are not kept while paused.
+- **Remove** deletes the connection and any records still waiting. Records your LRS
+  already has stay there.
+
+## Common questions
+
+<Accordions type="single">
+
+<Accordion title="The test says the address could not be reached.">
+Check the address against your LRS's instructions. It is the address for outside apps,
+not the address of its dashboard. An address on your own office network cannot be
+used; use the LRS's public address.
+</Accordion>
+
+<Accordion title="The test says the key and secret were not accepted.">
+Copy both again from your LRS. Some LRSs show the secret only once, so you may need to
+create a new set of credentials.
+</Accordion>
+
+<Accordion title="Can I send records from before I connected?">
+No. Records are sent from the moment the connection is on.
+</Accordion>
+
+<Accordion title="Does a cmi5 package's own reporting go to my LRS?">
+Its results do. A cmi5 package reports to your academy while the learner works, and its
+completion, pass or fail and score reach your LRS as records of that package, the same as
+for a SCORM package.
+</Accordion>
+
+</Accordions>
+
+## Related pages
+
+<Cards>
+  <Card title="Integrations" description="Everything else your academy connects to." href="/docs/knowledgebase/settings/integrations" />
+</Cards>
