@@ -1,0 +1,152 @@
+---
+title: "SCORM packages"
+description: "Add courses made in Articulate, iSpring, Captivate and other authoring tools, and see how learners did."
+---
+
+A SCORM package is a lesson or a whole module built in an authoring tool — Articulate
+Storyline or Rise, iSpring, Adobe Captivate, Elucidat and the like — and exported as one
+zip file. Add it to a course and learners play it in the course page, with their place,
+their score and their completion saved as they go.
+
+<WhoCan roles="Admin, Instructor" />
+
+## Before you start
+
+SCORM packages are off until you turn them on, in
+<Path>Settings > Integrations > Content standards</Path>. Turn on **SCORM packages**. If
+the switch cannot be turned on, your plan does not include it yet.
+
+## Exporting from your authoring tool
+
+Publish or export the course as one of:
+
+- **SCORM 1.2** — the most widely supported; pick it when unsure.
+- **SCORM 2004** (3rd or 4th edition).
+- **cmi5**.
+
+Choose **HTML5** output, not Flash, and keep the zip exactly as the tool made it. Do not
+unpack it and zip it again.
+
+Exports labelled **xAPI** or **Tin Can**, and **AICC**, are not played as packages.
+Export the same course again as SCORM or cmi5.
+
+## Adding a package to a course
+
+<Steps>
+<Step>
+Open the course in the course builder and click **SCORM package**.
+</Step>
+<Step>
+Give it a title if you want one different from the package's own, then click
+**Upload zip** and choose the file. A package can be up to 500 MB.
+</Step>
+<Step>
+The package is added to the course straight away and shows **Preparing the package**
+while we unpack and check it. This usually takes under a minute; you can close the
+window and come back.
+</Step>
+<Step>
+When it is ready you see its version and, for a package with several parts, how many
+parts it has. Click **Preview** to play it as a learner would. Nothing you do in a
+preview is saved or counts toward a grade.
+</Step>
+</Steps>
+
+If a package cannot be used, the window says why and what to change in your authoring
+tool — for example a package that needs Flash, or a zip that was unpacked and zipped
+again.
+
+## Settings
+
+Click the package in the course builder and open **Settings**.
+
+| Setting | What it does |
+|---|---|
+| **Title** | What learners see in the course. |
+| **Pass mark from the package** | Most packages carry their own pass mark. Turn this off to set your own **Pass mark (%)**. |
+| **Attempts allowed** | How many times a learner may start it. 0 means as often as they like. |
+| **Counts toward the grade** | The learner's best attempt goes into the course grade. |
+| **Opens** | **In the course page**, or **In a new tab** for packages built to fill a whole window. |
+
+How the package counts toward finishing the course follows its
+[completion rule](/docs/knowledgebase/progress-grading/completion-rules).
+
+## Replacing a package
+
+Fixed a typo in Storyline? Click **Replace zip** and upload the new export. Learners get
+the new version once it is ready. Anyone part-way through an attempt finishes it on the
+version they started, and their progress is kept. If the new upload cannot be used,
+learners keep getting the previous version.
+
+If the same package is used in more than one course, its settings and a replaced zip
+apply everywhere it is used.
+
+## What learners see
+
+Learners open the package like any other item. It plays in the page (or a new tab), and
+picks up where they left off when they come back. A package with several parts shows the
+parts beside the player so they can move between them.
+
+When they finish, the item is marked complete by itself — learners do not tick it off.
+After finishing, opening it again offers **Review your last attempt** and, when attempts
+remain, **Start a new attempt**. The same works in the mobile app.
+
+## The report
+
+Click the package in the course builder and open **Attempts**: every learner in the
+course with their status, attempts used, best and latest score, the time they spent and
+when they last opened it. **View** shows one attempt part by part, with the answers the
+package recorded. **Download CSV** saves the list.
+
+**Reset** cancels an attempt: it stops counting, the learner gets it back, and their best
+score and grade are worked out again from the attempts left. A learner who had already
+finished stays marked complete.
+
+**Questions** shows each question the package reported: how many learners answered it,
+how many got it right, and the most common answers. Most quiz slides report their
+questions; content slides do not.
+
+## Limits
+
+- Packages are played online. The mobile app does not download them for offline use.
+- A package can be up to 500 MB. If yours is larger, reduce video quality in the
+  authoring tool, or host long videos separately.
+- Advanced SCORM 2004 sequencing rules are not applied; learners move between parts with
+  the parts list and the package's own next and previous buttons.
+
+<Callout type="warn">
+**A package reports its own result.** The score and completion come from the package
+itself, running in the learner's browser, so a determined learner with technical skill
+could make a package report itself as finished. This is true of SCORM on every platform.
+Use a [quiz](/docs/knowledgebase/assessments/creating-quizzes) for high-stakes tests, and
+compare the time spent with the result in the report when something looks unlikely.
+</Callout>
+
+## Common questions
+
+<Accordions type="single">
+
+<Accordion title="Can I use an iFrame or Embed lesson instead?">
+An iFrame or Embed lesson shows outside content but cannot record a score or
+completion from it. Use a SCORM package item for anything exported as SCORM.
+</Accordion>
+
+<Accordion title="A learner's progress didn't save.">
+Progress is saved every few seconds while they work and when they leave the page. A
+package that never reports progress (some "web object" exports do not) cannot be tracked;
+export it again as SCORM.
+</Accordion>
+
+<Accordion title="Can I remove a package from a course?">
+Yes. Remove the item in the course builder like any other. Learners' attempts are kept.
+</Accordion>
+
+</Accordions>
+
+## Related pages
+
+<Cards>
+  <Card title="Curriculum builder" description="Adding, ordering and publishing course items." href="/docs/knowledgebase/courses/curriculum-builder" />
+  <Card title="Completion rules" description="What a learner must do for an item to count as done." href="/docs/knowledgebase/progress-grading/completion-rules" />
+  <Card title="Integrations" description="Turning on SCORM packages and the other content standards." href="/docs/knowledgebase/settings/integrations" />
+</Cards>
