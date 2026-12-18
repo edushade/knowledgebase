@@ -40,6 +40,12 @@ done when the package says it is complete; **Attempted with a Pass** also needs 
 judged by the package or, when the package reports only a score, by its pass mark. A
 learner cannot mark a package done by hand.
 
+An [external tool](/docs/knowledgebase/courses/external-tools) works the same way: the
+tool reports the result. **Default** waits for a final score when the tool sends scores,
+and otherwise counts the activity done when the learner submits in the tool; **Attempt
+only** counts the submission; **Attempted with a Pass** needs the best score to reach the
+activity's pass mark.
+
 <Callout type="warn">
 **Attempted with a Pass can lock a learner out.** If a quiz has to be passed to count as
 done, and something later is waiting for it, a learner who keeps failing goes nowhere.

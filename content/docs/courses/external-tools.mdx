@@ -1,0 +1,156 @@
+---
+title: "External tools"
+description: "Open learning tools from other companies inside a course, with their scores coming back to your gradebook."
+---
+
+An external tool is a learning activity that lives on another company's website — a
+publisher's exercises, a lab simulator, a coding sandbox, an H5P activity — and opens
+inside a lesson of your course. Learners do not sign in a second time, and when the tool
+marks their work, the score comes back to your gradebook like a quiz.
+
+External tools connect through a standard called **LTI 1.3**. If a tool's provider says
+they support "LTI 1.3" or "LTI Advantage", it can be connected here.
+
+<WhoCan roles="Admin, Instructor" />
+
+## Before you start
+
+External tools are off until you turn them on, in
+<Path>Settings > Integrations > Content standards</Path>. Turn on **External tools
+(LTI)**. If the switch cannot be turned on, your plan does not include it yet.
+
+You also need the tool's set-up details from its provider. Most providers have a page
+called "LTI 1.3 registration", "Add a platform" or similar.
+
+## Connecting a tool
+
+You connect each tool once; after that every course can use it.
+
+<Steps>
+<Step>
+Go to <Path>Settings > Integrations > External tools</Path> and click **Add tool**.
+</Step>
+<Step>
+Under **Enter these from the tool**, fill in what the provider gives you: the tool's
+name, its **Login initiation URL**, its **Launch URL**, any **Redirect URLs**, and its
+**public keyset (JWKS) URL**. If the provider gives you a public key instead of a keyset
+address, turn on **Paste a public key instead of a JWKS URL** and paste it. If the tool
+lets you choose content from inside it, also add its **Deep linking URL**.
+</Step>
+<Step>
+Choose what the tool may know about your learners. **Share learners' names** and **Share
+learners' email addresses** are both off at first: the tool then sees only an
+identifier for each learner.
+</Step>
+<Step>
+Click **Add tool**. The window stays open and now shows, under **Give these to the
+tool**, your **Issuer**, **Client ID**, **Deployment ID**, **OIDC auth URL**, **Access
+token URL** and **Public keyset (JWKS) URL**. Copy each into the provider's
+registration page.
+</Step>
+<Step>
+Back in the list, open the tool's menu and click **Test launch**. The tool opens in a
+new tab as you, as a teacher. If it opens without an error, the connection works.
+</Step>
+</Steps>
+
+## Adding a tool activity to a course
+
+<Steps>
+<Step>
+Open the course in the course builder and click **External tool**.
+</Step>
+<Step>
+Choose the tool. If the tool lets you choose content, click **Choose content**: the tool
+opens in a window, you pick one or more activities there, and they are added to the
+course when the tool sends them back.
+</Step>
+<Step>
+Or fill in the activity yourself: a **Title**, and an **Activity address** if the
+provider gave you one (leave it empty to open the tool's start page).
+</Step>
+<Step>
+Turn on **The tool sends a score** if the tool marks the work. Enter what the score is
+**Out of** and, if you want one, a **Pass mark %**. Click **Add activity**.
+</Step>
+</Steps>
+
+Turn on **Open in a new tab** for a tool that does not work inside a page; learners then
+get an **Open activity** button.
+
+## How results count
+
+A tool reports results by itself. Learners cannot mark a tool activity complete.
+
+- **A tool that sends a score** completes the activity once the score is final, by
+  default. The score is the learner's best one and counts in the gradebook like a quiz.
+- **A tool that sends no score** completes the activity when the tool says the learner
+  has submitted or finished it.
+- You can change this per activity with the usual
+  [completion rules](/docs/knowledgebase/progress-grading/completion-rules): **Attempt
+  only** counts it done once the learner submits in the tool; **Attempted with a Pass**
+  needs their best score to reach the pass mark.
+
+## What the learner sees
+
+The activity opens inside the course page, with the tool's name above it. A tool set to
+open in a new tab shows an **Open activity** button instead, and the course page
+refreshes the learner's progress when they come back. In the app, the tool opens inside
+the app.
+
+## Turning a tool off or removing it
+
+In <Path>Settings > Integrations > External tools</Path>, open the tool's menu:
+
+- **Turn off** keeps the tool's activities in your courses, but learners see "This tool
+  is switched off at the moment" until you turn it on again.
+- **Remove** works only once no course uses the tool. Remove its activities from your
+  courses first, or turn the tool off instead.
+
+Turning **External tools (LTI)** off in Content standards stops new tools and
+activities being added. Activities already in your courses keep opening.
+
+## Common questions
+
+<Accordions type="single">
+
+<Accordion title="The tool shows &quot;We couldn't open this tool&quot;.">
+The tool and your academy disagree about the set-up. Check that the **Client ID**,
+**Deployment ID** and **Issuer** in the tool match the ones under **Give these to the
+tool**, and that the tool's **Redirect URLs** are entered exactly as the provider wrote
+them. Then try **Test launch** again.
+</Accordion>
+
+<Accordion title="&quot;This link has expired&quot; appears in the tool.">
+Each opening of a tool is valid for a few minutes and only once. Close the message and
+open the activity again from the course.
+</Accordion>
+
+<Accordion title="A learner finished the tool but has no score.">
+Scores arrive when the tool marks the work, which can be later — for example, after a
+teacher marks it inside the tool. Check that **The tool sends a score** is on for the
+activity. If the tool has a scores or grades setting for LTI, it must be turned on there
+too.
+</Accordion>
+
+<Accordion title="Can the tool see my whole class list?">
+Only if the tool asks for it, and then only the learners of the course it was opened
+from. Their names and email addresses are included only when you turned those on for the
+tool.
+</Accordion>
+
+<Accordion title="Can I put my courses inside another school's system instead?">
+No. External tools bring other tools into your courses; your courses cannot be opened
+from another learning system this way.
+</Accordion>
+
+</Accordions>
+
+## Related pages
+
+<Cards>
+  <Card title="Integrations" description="Content standards and the other connections." href="/docs/knowledgebase/settings/integrations" />
+  <Card title="SCORM packages" description="Courses made in authoring tools, played here." href="/docs/knowledgebase/courses/scorm-packages" />
+  <Card title="Completion rules" description="When an item counts as done." href="/docs/knowledgebase/progress-grading/completion-rules" />
+  <Card title="Curriculum builder" description="Adding items to a course." href="/docs/knowledgebase/courses/curriculum-builder" />
+</Cards>
