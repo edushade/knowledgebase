@@ -63,6 +63,34 @@ grid view offers the same actions on each card.
 
 **Manual Entry**, above the list, records a payment taken outside the site.
 
+## Refunds in the export and reports
+
+Exporting the list gives one row for each payment and one for each refund that went
+through. <Path>Commerce > Reports</Path> lists them the same way, on screen and in Excel.
+
+On a refund's row:
+
+| Column | What it holds |
+|---|---|
+| **Date** | The day the money went back, not the day of the payment. |
+| **Amount** | What went back, as a minus: *-4000.00*. |
+| **Status** | **Refund**. |
+| **Transaction ID** | The refund's own ID. |
+| **Gateway Transaction ID** | The payment service's number for the refund, when it gives one. |
+| **Refund of** | The transaction ID of the payment it belongs to. |
+
+The payment keeps its own row, date and full amount. Its status reads **Refunded** once
+all of it has gone back, and stays **Paid** after a partial refund.
+
+A month's file therefore holds what was paid and what was refunded in that month. A
+payment from November refunded in December is in November's file as it was paid, and the
+refund is in December's. To work out what you kept, leave the status filter empty, then add
+up **Amount** for the rows marked **Paid**, **Refunded** and **Refund**, one currency at a
+time.
+
+Filters other than the date follow the payment. Filtering by **Paid**, for example, leaves
+out payments refunded in full, and their refunds with them.
+
 ## Who referred a payment
 
 Where you run [referrals](/docs/knowledgebase/selling-payments/referrals), a report in
