@@ -1,21 +1,22 @@
 ---
 title: "Reusable Content"
-description: "Four ways to use the same material twice, and which one to pick."
+description: "The ways to use the same material twice, and which one to pick."
 ---
 
-There is no single "reuse" button. There are four different mechanisms, each with its
+There is no single "reuse" button. There are several different mechanisms, each with its
 own behaviour, and picking the wrong one is how a course ends up quietly out of step
 with its copy.
 
 <WhoCan roles="Admin, Instructor" />
 
-## The four ways
+## The ways
 
 | Way | What you reuse | Does the copy stay linked? |
 |---|---|---|
 | **A quiz in several courses** | One quiz | **Yes** — it is the same quiz |
+| **A lesson or assignment as "the same lesson"** | One lesson or assignment from the Content Bank | **Yes** — it is the same item |
 | **A course in several learning paths** | One whole course | **Yes** — it is the same course |
-| **The Content Bank** | Questions, lessons, assignments | **No** — you take a copy |
+| **The Content Bank, as a copy** | Questions, lessons, assignments | **No** — you take a copy |
 | **Export and import** | A whole course | **No** — you get a separate course |
 
 ## Shared, not copied
@@ -25,21 +26,32 @@ Learners' attempts are kept per enrolment, so marks do not leak between courses 
 resetting a shared quiz for a learner affects it everywhere they have taken it, and the
 reset asks you to confirm that.
 
+**A lesson or assignment added as the same lesson is one item.** When you take a lesson or
+assignment from the [Content Bank](/docs/knowledgebase/courses/content-bank), the builder
+asks how the course should use it. Choose **Use the same lesson** and the course shows the
+banked one itself: edit it anywhere and every course that uses it changes. The edit form
+names those courses before you save. A learner taking two of those courses finishes it
+once and it counts in both. Its place in the curriculum, release schedule and completion
+rule are still set per course, and deleting it from one course leaves it everywhere else.
+
 **A course inside a learning path is the same course.** Rename it and every path
 containing it shows the new name. If you need a different version for one path, make a
 second course.
 
 <Callout type="warn">
 Shared means shared. Before you edit a quiz, check whether it is used elsewhere — a
-tidy-up in one course can change an exam another course is about to sit.
+tidy-up in one course can change an exam another course is about to sit. A shared lesson
+or assignment is marked **Shared** in the course builder, and its edit form says which
+courses a change reaches.
 </Callout>
 
 ## Copied, not shared
 
 **The [Content Bank](/docs/knowledgebase/courses/content-bank)** holds questions,
-lessons and assignments. When you pull one into a course, the course gets its own copy.
-Editing the bank afterwards changes nothing in courses that already took it, and editing
-the course's copy changes nothing in the bank.
+lessons and assignments. A question pulled into a quiz is always a copy. A lesson or
+assignment is a copy when you choose **Use a copy**. Editing the bank afterwards changes
+nothing in courses that already took a copy, and editing the course's copy changes nothing
+in the bank.
 
 That is deliberate: a question a cohort has already answered must not change under them.
 
@@ -57,7 +69,10 @@ batch's settings and — if you say **Yes, include all content** — its content
 
 - **The same exam in two courses** → add the same quiz to both. One place to fix a
   mistake.
-- **A question you will adapt** → the Content Bank. You want the copy to drift.
+- **A lesson every course should keep current** → the Content Bank, **Use the same
+  lesson**. One place to update it.
+- **A question or lesson you will adapt** → the Content Bank, as a copy. You want the
+  copy to drift.
 - **Next year's intake of a running batch** → **Re-use from Existing**.
 - **A course on another academy you run** → export and import.
 - **Three courses sold together** → neither. That is a
@@ -77,6 +92,11 @@ checked.
 Because it is the same quiz. The confirmation before a reset on shared content says
 which programmes are affected — it is worth reading. See
 [Attempts and retakes](/docs/knowledgebase/assessments/attempts-and-retakes).
+</Accordion>
+
+<Accordion title="How do I know whether a lesson is used anywhere else?">
+In the course builder a shared lesson or assignment is marked **Shared**, with how many
+courses use it. Open it to edit and, before you save, the form names those courses.
 </Accordion>
 
 <Accordion title="Can I copy one section from one course to another?">
