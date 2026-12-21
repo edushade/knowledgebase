@@ -1,82 +1,125 @@
 ---
 title: "Subscriptions"
-description: "What recurring billing actually looks like here — and the honest answer about what is and is not finished."
+description: "Sell a plan learners pay for each month, quarter or year: what it opens, how renewals and reminders work, and how to see who is subscribed."
 ---
 
-If you are looking for "set a monthly price and it renews itself", read this page before
-planning around it.
-
-<Callout type="warn">
-**Subscription is not one of the payment modes.** A price can be **One-time Purchase**,
-**Installment** or **Free**. There is no "subscription" option on the pricing form, and
-the Subscriptions screens are not in the Billing menu.
-</Callout>
+A subscription plan opens a set of courses — or everything you teach — for as long as the
+learner keeps paying. They pay for one period at a time: a month, a quarter, a year, or any
+length you choose.
 
 <WhoCan roles="Admin" />
 
-## How to sell recurring access today
+## How it works
 
-Use **limited access** on a one-time price:
+1. You make a plan and choose what it opens and what each period costs.
+2. Learners find it on your website's **Subscription plans** page and subscribe.
+3. As soon as the payment arrives, every course in the plan opens for them, until the end of
+   the period they paid for.
+4. A few days before the period ends, we send them a reminder with a link to pay for the next
+   one.
+5. If they pay, their access carries on without a gap. If they don't, it closes when the period
+   ends — and opens again the moment they pay.
 
-1. Set the mode to **One-time Purchase**.
-2. Set **Access duration** to **Limited** — 1 month, 6 months, 1 year.
-3. The learner buys. When the duration runs out, their access lapses.
-4. They buy again to continue.
+<Callout type="info">
+**Learners pay each period themselves.** bKash, Nagad, Rocket and the other local wallets
+don't keep a card on file to charge again, so each renewal is a payment the learner makes
+from the reminder or from their dashboard — by card, wallet or any way you accept online.
+Someone who pays you in cash or by bank transfer can have the renewal recorded by you.
+</Callout>
 
-It is a renewal the learner initiates rather than one you take automatically. For an
-academy where most people pay by mobile wallet rather than a stored card, that is closer
-to how money actually moves anyway.
+## Making a plan
 
-See [Pricing](/docs/knowledgebase/selling-payments/pricing).
+Go to <Path>Billing > Subscriptions > Plans</Path> and select **Create Plan**.
 
-## Managing lapsing access
+| Field | What it decides |
+|---|---|
+| **Plan Name** and **Display Name** | What learners see on your website and in their dashboard. |
+| **Description** | One or two lines about what the plan is for. |
+| **Content Access** | **All contents** opens every course and learning path you publish. **Individual contents** opens only the courses, learning paths, batches or events you pick. |
+| **Pricing Cycles** | One price per period — for example 30 days, 90 days and 365 days. Learners choose one when they subscribe, and can switch when they renew. |
+| **Offer free trial** | A free first period. The learner pays nothing to start, and is reminded to pay before the trial ends. |
+| **Status** | Only **Active** plans are shown on your website. |
 
-Lapsed access is visible, so it can be worked:
+Your website lists every active plan at **/subscriptions** on your site, with what it opens and
+each cycle's price. Add a link to it in your menu so learners can find it.
 
-- The enrolment list shows **Expires**, **Access** and **Access ended**.
-- The billing overview surfaces **Lapsed subscriptions** and **Subscription renewals
-  overdue**.
-- An [audience](/docs/knowledgebase/communication/audiences) can be built from the
-  learners whose access is about to run out, and a
-  [campaign](/docs/knowledgebase/communication/campaigns) sent to them.
+## What learners see
 
-A reminder a week before access ends recovers far more than one sent after.
+On your website, the **Subscription plans** page shows each plan and a **Subscribe** button.
+Checkout works exactly as it does for a course, with all the ways you take payment.
+
+In their dashboard, **Subscriptions** shows each plan they have, what it opens and the date
+their paid period ends. From there they can:
+
+- **Pay for the next period** — at any time; paying early adds the new period after the
+  current one, so no days are lost.
+- **Renew to get access back** after a period ended unpaid.
+- **Cancel subscription** — they keep everything until the period they paid for ends, and we
+  stop reminding them. Until then they can choose **Keep my subscription** to undo it.
+
+A learner's progress is never lost when access closes. Everything is where they left it when
+they renew.
+
+## Reminders
+
+We send three messages about each subscription:
+
+| Message | When |
+|---|---|
+| Subscription started or renewed | When the payment arrives |
+| Renewal reminder, with a link to pay | Three days before the period ends |
+| Access ended | When a period ends unpaid |
+
+A learner who cancelled gets a confirmation with the date their access ends, and no renewal
+reminders. You can change how many days ahead the renewal reminder goes, and the hour it is
+sent, under <Path>Settings > Control Panel > User Settings > Reminders and Progress Reports</Path>.
+
+## Seeing your subscribers
+
+<Path>Billing > Subscriptions > Subscribers</Path> lists everyone with a subscription: the plan,
+what they pay, when their period ends and whether they are paid up, due soon or overdue. A
+learner who cancelled shows as **Cancelled**, with the date their access ends.
+
+To record a renewal someone paid you in person or by transfer, open the row's menu and choose
+**Record renewal payment**. Pick how they paid and the date; their access is extended by one
+period straight away.
+
+<Path>Billing > Subscriptions > Failed Renewals</Path> lists renewals that did not go through,
+so you can follow up.
 
 ## Paying over time is a different thing
 
 If what you want is "the fee split across six months", that is an
-[instalment plan](/docs/knowledgebase/selling-payments/installments), which is fully
-supported — down payment, schedule, grace period, late fees and all.
-
-Instalments pay off a fixed total. A subscription would pay for continuing access. Most
-academies asking for a subscription actually want instalments.
+[instalment plan](/docs/knowledgebase/selling-payments/installments). Instalments pay off a
+fixed total for one course; a subscription pays for continuing access to everything in the
+plan for as long as the learner wants it.
 
 ## Common questions
 
 <Accordions type="single">
 
 <Accordion title="Can I charge a card automatically every month?">
-Not from the pricing form. Limited access, bought again, is the supported shape.
+No. Each period is paid by the learner, from the reminder link or their dashboard. That is how
+wallet payments work, and it means nobody is charged for a month they didn't want.
 </Accordion>
 
-<Accordion title="What are the Subscribers and Failed Renewals screens?">
-Groundwork for recurring billing that is not finished and is not in the menu. Do not
-build a commercial plan on them.
+<Accordion title="What happens if a learner pays late?">
+Their access closes on the day the period ends. When they pay, it opens again straight away,
+and the new period starts from the day they paid.
+</Accordion>
+
+<Accordion title="I added a new course. Do subscribers on an All contents plan get it?">
+Yes. It opens for them at their next renewal. To open it sooner, enrol them yourself.
 </Accordion>
 
 <Accordion title="How do I stop someone's access?">
-Let the duration lapse, or end their enrolment. See
+Refund the subscription payment, or end their enrolment. See
 [Admin and bulk enrollment](/docs/knowledgebase/enrollment-access/admin-and-bulk-enrollment).
 </Accordion>
 
-<Accordion title="Can I offer a free trial?">
-Not as a trial that converts by itself. The closest thing is a free price with limited
-access — a month free, then they buy.
-</Accordion>
-
-<Accordion title="Does a learner lose their progress when access lapses?">
-No. Their record is intact. They lose access to the content, and get it back when they
-buy again.
+<Accordion title="Can a learner change from monthly to yearly?">
+Yes. When they pay for the next period, they choose the cycle. The new one starts when the
+current one ends.
 </Accordion>
 
 </Accordions>
@@ -84,7 +127,7 @@ buy again.
 ## Related pages
 
 <Cards>
-  <Card title="Pricing" description="Limited access, which is how recurring is built." href="/docs/knowledgebase/selling-payments/pricing" />
-  <Card title="Installments" description="Paying a fixed fee over time — fully supported." href="/docs/knowledgebase/selling-payments/installments" />
-  <Card title="Campaigns" description="Reminding learners before their access lapses." href="/docs/knowledgebase/communication/campaigns" />
+  <Card title="Pricing" description="One-time, instalment and free prices for single courses." href="/docs/knowledgebase/selling-payments/pricing" />
+  <Card title="Installments" description="Paying a fixed fee over time." href="/docs/knowledgebase/selling-payments/installments" />
+  <Card title="Chasing overdue payments" description="Following up renewals that were not paid." href="/docs/knowledgebase/how-to/chase-overdue-payments" />
 </Cards>
