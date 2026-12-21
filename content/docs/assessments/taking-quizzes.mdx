@@ -38,12 +38,13 @@ A learner who leaves an open quiz for another page of their dashboard is not cut
 from it. A reminder sits at the bottom of every dashboard page with the quiz's name:
 
 - **On a timed quiz** it counts down the same time left the quiz shows, and turns red in
-  the last minute. Leaving the quiz does not pause the clock.
+  the last minute. Leaving the quiz does not pause the clock. If you allow pausing, a
+  paused quiz shows *Paused* here instead, and its time waits.
 - **On a quiz with no time limit** it says *Quiz in progress*, without a countdown, and
   stays until the learner submits, however long ago they started, unless you unpublish
   the quiz or its schedule closes it.
 
-Clicking it takes the learner straight back to the quiz where they left it. The reminder
+Clicking it takes the learner straight back to the question they were on. The reminder
 goes once they submit, or once time runs out and the quiz is handed in for them. When time
 has just run out it says so, and opening the quiz then still saves their last answers.
 
@@ -69,6 +70,8 @@ you set. They can listen to how it should sound first, and, where you allow it, 
 their recording next to the model. The browser asks once for the microphone.
 
 Their result says **Waiting for your teacher** on that question until a teacher marks it.
+Until then the quiz's result says it is waiting for marking, with the score so far,
+rather than a pass or fail.
 See [Grading quizzes](/docs/knowledgebase/assessments/grading-quizzes#recordings-to-mark).
 
 ## Submitting
