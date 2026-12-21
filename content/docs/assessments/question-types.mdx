@@ -86,6 +86,7 @@ If you need ordering, Matching does the job: steps on one side, positions on the
 |---|---|
 | **Question Title** | The question itself. Required. |
 | **Score** | What it is worth, from 0.1 to 100. |
+| **Negative score** | Marks taken off for a wrong answer. 0, the default, takes nothing off. |
 | **Required** | Whether the learner may leave it blank. Nothing to do with marks. |
 | **Explanation** | Shown after the answer, where you have allowed that. |
 | **Shuffle Options** | Scramble this question's options. |
@@ -112,6 +113,10 @@ The question's **Score** follows the boxes: the best choice's marks, every choic
 marks together, or every pair's marks together. A learner never gets more than the
 question is worth, and never loses more than that on it. Switch it off to go back to
 marking the question as a whole.
+
+While these marks are on, they decide the question alone: its **Negative score** is not
+used, and the box is greyed out. To take marks off a wrong choice, give that choice a
+negative number.
 
 ## Choosing well
 
@@ -166,8 +171,22 @@ of four pairs gets the fourth free.
 </Accordion>
 
 <Accordion title="Can a question be worth negative marks?">
-A question can carry a negative score for a wrong answer, set beside its score. Use it
-carefully — it punishes guessing, and it punishes learners who are unsure but right.
+Yes. Set a **Negative score** beside the question's score, and a wrong answer loses that
+many marks instead of scoring 0. For example, a question worth 2 with a negative score
+of 0.5 gives 2 for the right answer and takes 0.5 off for a wrong one.
+
+- **A question left blank loses nothing.** Only an answer that is wrong costs marks.
+- **Part marks are kept.** If an answer earns some of the marks — a few pairs matched,
+  some of several right choices picked — it keeps them, and nothing is taken off.
+- **It never costs more than the question is worth.**
+- **A result never goes below 0.** Negative marks take back what other answers earned;
+  a learner who gets everything wrong scores 0, not less.
+- **Marks for each choice or pair come first.** When those are switched on, the negative
+  score is not used.
+
+The marks a learner lost show in their answers, in the results and merit lists, and in
+the question's average in quiz analytics. Use it carefully — it punishes guessing, and
+it punishes learners who are unsure but right.
 </Accordion>
 
 <Accordion title="I have older questions of a type that is not in the picker.">
