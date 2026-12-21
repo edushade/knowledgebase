@@ -14,7 +14,7 @@ Everything that governs files sits in <Path>Settings > Control Panel</Path> unde
 |---|---|
 | **Max upload file size (MB)** | The limit for your team. |
 | **Max upload file size for learners (MB)** | A separate limit for learners, who upload assignments. |
-| **Allowed file types** | A comma-separated list of what is accepted. |
+| **Allowed file types** | What can be attached and uploaded. Empty accepts any file. |
 | **Video speed controls** | Whether learners can change playback speed. |
 | **Video quality controls** | Whether they can change quality. |
 | **Video downloads** | Whether videos can be downloaded. |
@@ -84,8 +84,36 @@ will ever watch.
 
 ## Allowed file types
 
-List what you actually need. A short list prevents accidents — somebody uploading an
-installer, or a format nothing can open.
+Leave it empty and any file is accepted. That is how a new academy starts.
+
+To limit it, list what you actually need, separated by commas. You can name a kind of
+file or an exact type:
+
+| You write | What it accepts |
+|---|---|
+| `image` | Any picture: JPG, PNG, GIF, WebP and so on. |
+| `video`, `audio` | Any video, or any sound file. |
+| `document` | PDF, Word, Excel, PowerPoint, OpenDocument, RTF, text and CSV. |
+| `pdf`, `docx`, `zip` | That one type, by its ending. |
+
+For example, `pdf, docx, image` accepts PDFs, Word files and pictures and nothing else.
+
+The list covers what people attach and what goes into your file library:
+
+- assignment submissions;
+- files in chat, the forum, support requests and community posts;
+- a learner's payment screenshot;
+- anything your team uploads in the file manager.
+
+A file of another type is refused before it is saved, and the person sees which types
+you accept, for example: "We accept PDF, Word and image files here. Please choose one of
+those." A file renamed to look like an accepted type (a web page saved as `.jpg`) is
+refused too.
+
+Some uploads are always the same kind of file, so the list does not apply to them:
+profile pictures (always pictures), SCORM and other course packages (always a `.zip`),
+spoken answers recorded in a lesson, and photos taken during a supervised exam. Caption
+files are checked by the lesson's caption upload instead.
 
 Remember learners' assignments when you set it: a list without `pdf` and `docx` will
 stop submissions.
@@ -95,7 +123,9 @@ stop submissions.
 <Accordions type="single">
 
 <Accordion title="A learner's upload is refused.">
-The learner size limit, or the file type. Both are separate from your team's.
+The learner size limit, or **Allowed file types**. The message they see says which, and
+for a type it names the ones you accept. The size limit for learners is separate from
+your team's; the type list is the same for everyone.
 </Accordion>
 
 <Accordion title="Learners are sharing our course videos.">
