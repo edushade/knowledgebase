@@ -32,28 +32,35 @@ dates, and whether it is published. The buttons do three different jobs:
 
 ## Making a batch
 
-Click **Create Batch**. The dialog opens with two ways to start:
+Click **Create Batch**. The first choice, **Start from**, is how to begin:
 
-- **Start from Scratch** — an empty form.
-- **Re-use from Existing** — copy an existing batch. You are then asked whether to copy
-  its content too: **Yes, include all content** or **No, create empty cohort**. Use this
+- **New batch** — an empty form.
+- **Copy of an existing batch** — pick the batch to copy, then whether to copy its
+  content too: **Yes, include all content** or **No, create an empty batch**. Use this
   for the next intake of a course you already run.
+
+The form below is in three parts: **Batch**, **Schedule** and **Live classes**. The
+settings you change less often are folded under **More options** at the bottom —
+**Enrollment Open**, **Allow Late Enrollment**, the transcript and certificate switches,
+the batch name on the certificate, when the certificate is available, the description
+and the thumbnail. While something the batch needs is still empty, the line beside the
+buttons names it.
 
 <Screenshot
   src="/kb/courses/create-cohort.png"
-  alt="The Create New Cohort dialog with Start from Scratch and Re-use from Existing tabs, and fields for Cohort Title, Cohort Code, Description, Max Enrollment and Status"
-  caption="Breakpoints Preview on the right fills itself in once you have set the dates and the interval."
+  alt="The Create New Batch dialog with Start from: New batch or Copy of an existing batch, then Batch Title, Batch Code, Max Enrollment, Status and Instructors"
+  caption="The line beside the buttons says what the batch still needs before it can be created."
 />
 
 ### What the batch is called
 
 | Field | What it does |
 |---|---|
-| **Cohort Title** | What learners see — "Spring 2026 Cohort", "Batch 12". Required. |
-| **Cohort Code** | A short code used in certificate numbers. Leave it empty and it is worked out from the title, so "Cohort 14" becomes "C14". |
-| **Batch name on the certificate** | What this batch's certificates call it, when that is not its title — "الدفعة الأولى" on an Arabic certificate for a batch called "Batch 1". Leave it empty and the title is printed. It appears only on a design that has a place for the batch. |
-| **Description** | Optional. Shown to learners choosing between batches. |
-| **Thumbnail** | A cover image for this batch. Without one, the course's thumbnail is used. |
+| **Batch Title** | What learners see — "Spring 2026 Batch", "Batch 12". Required. |
+| **Batch Code** | A short code used in certificate numbers. Leave it empty and it is worked out from the title, so "Batch 14" becomes "B14". |
+| **Batch name on the certificate** | Under **More options**. What this batch's certificates call it, when that is not its title — "الدفعة الأولى" on an Arabic certificate for a batch called "Batch 1". Leave it empty and the title is printed. It appears only on a design that has a place for the batch. |
+| **Description** | Under **More options**. Optional. Shown to learners choosing between batches. |
+| **Thumbnail** | Under **More options**. A cover image for this batch. Without one, the course's thumbnail is used. |
 
 ### Who may join, and how many
 
@@ -61,27 +68,28 @@ Click **Create Batch**. The dialog opens with two ways to start:
 |---|---|
 | **Max Enrollment** | Seats in this batch. **0 means unlimited.** This is the limit that counts — the course's own Maximum Enrollments does not apply to a batch. |
 | **Status** | **Published** makes the batch joinable. A draft batch is invisible to learners. |
-| **Enrollment Open** | Off refuses new learners without hiding the batch. |
+| **Enrollment Open** | Under **More options**. Off refuses new learners without hiding the batch. |
 | **Instructors** | Who teaches this batch. Required. A batch can have different teachers from the course. |
 
 ### When it runs
 
 <Screenshot
   src="/kb/courses/create-cohort-schedule.png"
-  alt="The lower half of the Create New Cohort dialog with Start Date and End Date, Certificate available from, Breakpoint Interval, Live Class Days, Allow Late Enrollment and live class times"
-  caption="Breakpoint Interval is the one to think about — it decides how the batch is cut into terms, and it is awkward to change later."
+  alt="The Schedule and Live classes parts of the Create New Batch dialog: Start and End Date & Time, Breakpoint Interval, Breakpoints Preview, Live Class Days and times, and More options folded at the bottom"
+  caption="Breakpoint Interval is the one to think about — it decides how the batch is cut into terms, and it is awkward to change later. The Breakpoints Preview under it fills itself in once you have set the dates."
 />
 
 | Field | What it does |
 |---|---|
 | **Start Date & Time** | When the batch begins. Required. |
 | **End Date & Time** | When it finishes. Required. |
-| **Certificate available from** | A date before which a passing learner still cannot download their certificate. Leave it empty and the batch's end date is used. |
-| **Allow Late Enrollment** | On lets people join after the batch has started. Off closes it the moment teaching begins. See [Enrolment windows](/docs/knowledgebase/enrollment-access/enrollment-windows). |
+| **Certificate available from** | Under **More options**. A date before which a passing learner still cannot download their certificate. Leave it empty and the batch's end date is used. |
+| **Allow Late Enrollment** | Under **More options**. On lets people join after the batch has started. Off closes it the moment teaching begins. See [Enrolment windows](/docs/knowledgebase/enrollment-access/enrollment-windows). |
 
 ### What this batch publishes
 
-Two of the course's own settings can be answered again, for this batch alone.
+Two of the course's own settings can be answered again, for this batch alone, under
+**More options**.
 
 | Field | What it does |
 |---|---|
@@ -182,7 +190,7 @@ The batch. Each one carries its own price, so an early batch can be cheaper than
 one. See [Pricing](/docs/knowledgebase/selling-payments/pricing).
 </Accordion>
 
-<Accordion title="What does Re-use from Existing copy?">
+<Accordion title="What does Copy of an existing batch copy?">
 The batch's settings always — including **Transcript for this batch** and **Certificate
 for this batch**, so a copy of a withheld batch is withheld too. Its content only if you
 answer **Yes, include all content**. It does not copy learners, marks or prices. Dates
